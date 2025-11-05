@@ -1,0 +1,1033 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jmeterTestPlan version="1.2" properties="5.0" jmeter="5.6.3">
+  <hashTree>
+    <TestPlan guiclass="TestPlanGui" testclass="TestPlan" testname="Test Plan">
+      <elementProp name="TestPlan.user_defined_variables" elementType="Arguments" guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
+        <collectionProp name="Arguments.arguments"/>
+      </elementProp>
+    </TestPlan>
+    <hashTree>
+      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Usuários Simultâneos">
+        <intProp name="ThreadGroup.num_threads">100</intProp>
+        <intProp name="ThreadGroup.ramp_time">15</intProp>
+        <boolProp name="ThreadGroup.same_user_on_next_iteration">true</boolProp>
+        <stringProp name="ThreadGroup.on_sample_error">continue</stringProp>
+        <elementProp name="ThreadGroup.main_controller" elementType="LoopController" guiclass="LoopControlPanel" testclass="LoopController" testname="Loop Controller">
+          <stringProp name="LoopController.loops">3</stringProp>
+          <boolProp name="LoopController.continue_forever">false</boolProp>
+        </elementProp>
+      </ThreadGroup>
+      <hashTree>
+        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="SWAPI - Luke Skywalker " enabled="true">
+          <stringProp name="HTTPSampler.domain">swapi.tech</stringProp>
+          <stringProp name="HTTPSampler.port">/api/people/1</stringProp>
+          <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+          <stringProp name="HTTPSampler.method">GET</stringProp>
+          <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+          <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
+          <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
+            <collectionProp name="Arguments.arguments"/>
+          </elementProp>
+        </HTTPSamplerProxy>
+        <hashTree/>
+        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="PokéAPI - Pikachu" enabled="true">
+          <stringProp name="HTTPSampler.domain">pokeapi.co</stringProp>
+          <stringProp name="HTTPSampler.port">/api/v2/pokemon/pikachu</stringProp>
+          <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+          <stringProp name="HTTPSampler.method">GET</stringProp>
+          <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+          <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
+          <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
+            <collectionProp name="Arguments.arguments"/>
+          </elementProp>
+        </HTTPSamplerProxy>
+        <hashTree/>
+        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Rick and Morty - Rick Sanchez" enabled="true">
+          <stringProp name="HTTPSampler.domain">rickandmortyapi.com</stringProp>
+          <stringProp name="HTTPSampler.port">/api/character/1</stringProp>
+          <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+          <stringProp name="HTTPSampler.method">GET</stringProp>
+          <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+          <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
+          <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
+            <collectionProp name="Arguments.arguments"/>
+          </elementProp>
+        </HTTPSamplerProxy>
+        <hashTree/>
+        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Harry Potter - Characters" enabled="true">
+          <stringProp name="HTTPSampler.domain">hp-api.onrender.com</stringProp>
+          <stringProp name="HTTPSampler.port">/api/characters</stringProp>
+          <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+          <stringProp name="HTTPSampler.method">GET</stringProp>
+          <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+          <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
+          <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
+            <collectionProp name="Arguments.arguments"/>
+          </elementProp>
+        </HTTPSamplerProxy>
+        <hashTree/>
+        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Game of Thrones - Jon Snow" enabled="true">
+          <stringProp name="HTTPSampler.domain">anapioficeandfire.com</stringProp>
+          <stringProp name="HTTPSampler.port">/api/characters/583</stringProp>
+          <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+          <stringProp name="HTTPSampler.method">GET</stringProp>
+          <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+          <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
+          <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
+            <collectionProp name="Arguments.arguments"/>
+          </elementProp>
+        </HTTPSamplerProxy>
+        <hashTree/>
+        <ConstantTimer guiclass="ConstantTimerGui" testclass="ConstantTimer" testname="Temporizador Constante">
+          <stringProp name="ConstantTimer.delay">500</stringProp>
+        </ConstantTimer>
+        <hashTree/>
+        <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="Ver Árvore de Resultados">
+          <boolProp name="ResultCollector.error_logging">false</boolProp>
+          <objProp>
+            <name>saveConfig</name>
+            <value class="SampleSaveConfiguration">
+              <time>true</time>
+              <latency>true</latency>
+              <timestamp>true</timestamp>
+              <success>true</success>
+              <label>true</label>
+              <code>true</code>
+              <message>true</message>
+              <threadName>true</threadName>
+              <dataType>true</dataType>
+              <encoding>false</encoding>
+              <assertions>true</assertions>
+              <subresults>true</subresults>
+              <responseData>false</responseData>
+              <samplerData>false</samplerData>
+              <xml>false</xml>
+              <fieldNames>true</fieldNames>
+              <responseHeaders>false</responseHeaders>
+              <requestHeaders>false</requestHeaders>
+              <responseDataOnError>false</responseDataOnError>
+              <saveAssertionResultsFailureMessage>true</saveAssertionResultsFailureMessage>
+              <assertionsResultsToSave>0</assertionsResultsToSave>
+              <bytes>true</bytes>
+              <sentBytes>true</sentBytes>
+              <url>true</url>
+              <threadCounts>true</threadCounts>
+              <idleTime>true</idleTime>
+              <connectTime>true</connectTime>
+            </value>
+          </objProp>
+          <stringProp name="filename"></stringProp>
+        </ResultCollector>
+        <hashTree/>
+        <ResultCollector guiclass="SummaryReport" testclass="ResultCollector" testname="Relatório de Sumário">
+          <boolProp name="ResultCollector.error_logging">false</boolProp>
+          <objProp>
+            <name>saveConfig</name>
+            <value class="SampleSaveConfiguration">
+              <time>true</time>
+              <latency>true</latency>
+              <timestamp>true</timestamp>
+              <success>true</success>
+              <label>true</label>
+              <code>true</code>
+              <message>true</message>
+              <threadName>true</threadName>
+              <dataType>true</dataType>
+              <encoding>false</encoding>
+              <assertions>true</assertions>
+              <subresults>true</subresults>
+              <responseData>false</responseData>
+              <samplerData>false</samplerData>
+              <xml>false</xml>
+              <fieldNames>true</fieldNames>
+              <responseHeaders>false</responseHeaders>
+              <requestHeaders>false</requestHeaders>
+              <responseDataOnError>false</responseDataOnError>
+              <saveAssertionResultsFailureMessage>true</saveAssertionResultsFailureMessage>
+              <assertionsResultsToSave>0</assertionsResultsToSave>
+              <bytes>true</bytes>
+              <sentBytes>true</sentBytes>
+              <url>true</url>
+              <threadCounts>true</threadCounts>
+              <idleTime>true</idleTime>
+              <connectTime>true</connectTime>
+            </value>
+          </objProp>
+          <stringProp name="filename"></stringProp>
+        </ResultCollector>
+        <hashTree/>
+        <ResultCollector guiclass="StatVisualizer" testclass="ResultCollector" testname="Relatório Agregado">
+          <boolProp name="ResultCollector.error_logging">false</boolProp>
+          <objProp>
+            <name>saveConfig</name>
+            <value class="SampleSaveConfiguration">
+              <time>true</time>
+              <latency>true</latency>
+              <timestamp>true</timestamp>
+              <success>true</success>
+              <label>true</label>
+              <code>true</code>
+              <message>true</message>
+              <threadName>true</threadName>
+              <dataType>true</dataType>
+              <encoding>false</encoding>
+              <assertions>true</assertions>
+              <subresults>true</subresults>
+              <responseData>false</responseData>
+              <samplerData>false</samplerData>
+              <xml>false</xml>
+              <fieldNames>true</fieldNames>
+              <responseHeaders>false</responseHeaders>
+              <requestHeaders>false</requestHeaders>
+              <responseDataOnError>false</responseDataOnError>
+              <saveAssertionResultsFailureMessage>true</saveAssertionResultsFailureMessage>
+              <assertionsResultsToSave>0</assertionsResultsToSave>
+              <bytes>true</bytes>
+              <sentBytes>true</sentBytes>
+              <url>true</url>
+              <threadCounts>true</threadCounts>
+              <idleTime>true</idleTime>
+              <connectTime>true</connectTime>
+            </value>
+          </objProp>
+          <stringProp name="filename"></stringProp>
+        </ResultCollector>
+        <hashTree/>
+        <ResultCollector guiclass="RespTimeGraphVisualizer" testclass="ResultCollector" testname="Response Time Graph">
+          <boolProp name="ResultCollector.error_logging">false</boolProp>
+          <objProp>
+            <name>saveConfig</name>
+            <value class="SampleSaveConfiguration">
+              <time>true</time>
+              <latency>true</latency>
+              <timestamp>true</timestamp>
+              <success>true</success>
+              <label>true</label>
+              <code>true</code>
+              <message>true</message>
+              <threadName>true</threadName>
+              <dataType>true</dataType>
+              <encoding>false</encoding>
+              <assertions>true</assertions>
+              <subresults>true</subresults>
+              <responseData>false</responseData>
+              <samplerData>false</samplerData>
+              <xml>false</xml>
+              <fieldNames>true</fieldNames>
+              <responseHeaders>false</responseHeaders>
+              <requestHeaders>false</requestHeaders>
+              <responseDataOnError>false</responseDataOnError>
+              <saveAssertionResultsFailureMessage>true</saveAssertionResultsFailureMessage>
+              <assertionsResultsToSave>0</assertionsResultsToSave>
+              <bytes>true</bytes>
+              <sentBytes>true</sentBytes>
+              <url>true</url>
+              <threadCounts>true</threadCounts>
+              <idleTime>true</idleTime>
+              <connectTime>true</connectTime>
+            </value>
+          </objProp>
+          <stringProp name="filename"></stringProp>
+        </ResultCollector>
+        <hashTree/>
+        <ResultCollector guiclass="GraphVisualizer" testclass="ResultCollector" testname="Graph Results">
+          <boolProp name="ResultCollector.error_logging">false</boolProp>
+          <objProp>
+            <name>saveConfig</name>
+            <value class="SampleSaveConfiguration">
+              <time>true</time>
+              <latency>true</latency>
+              <timestamp>true</timestamp>
+              <success>true</success>
+              <label>true</label>
+              <code>true</code>
+              <message>true</message>
+              <threadName>true</threadName>
+              <dataType>true</dataType>
+              <encoding>false</encoding>
+              <assertions>true</assertions>
+              <subresults>true</subresults>
+              <responseData>false</responseData>
+              <samplerData>false</samplerData>
+              <xml>false</xml>
+              <fieldNames>true</fieldNames>
+              <responseHeaders>false</responseHeaders>
+              <requestHeaders>false</requestHeaders>
+              <responseDataOnError>false</responseDataOnError>
+              <saveAssertionResultsFailureMessage>true</saveAssertionResultsFailureMessage>
+              <assertionsResultsToSave>0</assertionsResultsToSave>
+              <bytes>true</bytes>
+              <sentBytes>true</sentBytes>
+              <url>true</url>
+              <threadCounts>true</threadCounts>
+              <idleTime>true</idleTime>
+              <connectTime>true</connectTime>
+            </value>
+          </objProp>
+          <stringProp name="filename"></stringProp>
+        </ResultCollector>
+        <hashTree/>
+        <ResultCollector guiclass="StatGraphVisualizer" testclass="ResultCollector" testname="Aggregate Graph">
+          <boolProp name="ResultCollector.error_logging">false</boolProp>
+          <objProp>
+            <name>saveConfig</name>
+            <value class="SampleSaveConfiguration">
+              <time>true</time>
+              <latency>true</latency>
+              <timestamp>true</timestamp>
+              <success>true</success>
+              <label>true</label>
+              <code>true</code>
+              <message>true</message>
+              <threadName>true</threadName>
+              <dataType>true</dataType>
+              <encoding>false</encoding>
+              <assertions>true</assertions>
+              <subresults>true</subresults>
+              <responseData>false</responseData>
+              <samplerData>false</samplerData>
+              <xml>false</xml>
+              <fieldNames>true</fieldNames>
+              <responseHeaders>false</responseHeaders>
+              <requestHeaders>false</requestHeaders>
+              <responseDataOnError>false</responseDataOnError>
+              <saveAssertionResultsFailureMessage>true</saveAssertionResultsFailureMessage>
+              <assertionsResultsToSave>0</assertionsResultsToSave>
+              <bytes>true</bytes>
+              <sentBytes>true</sentBytes>
+              <url>true</url>
+              <threadCounts>true</threadCounts>
+              <idleTime>true</idleTime>
+              <connectTime>true</connectTime>
+            </value>
+          </objProp>
+          <stringProp name="filename"></stringProp>
+        </ResultCollector>
+        <hashTree/>
+        <ResultCollector guiclass="SimpleDataWriter" testclass="ResultCollector" testname="Simple Data Writer">
+          <boolProp name="ResultCollector.error_logging">false</boolProp>
+          <objProp>
+            <name>saveConfig</name>
+            <value class="SampleSaveConfiguration">
+              <time>true</time>
+              <latency>true</latency>
+              <timestamp>true</timestamp>
+              <success>true</success>
+              <label>true</label>
+              <code>true</code>
+              <message>true</message>
+              <threadName>true</threadName>
+              <dataType>true</dataType>
+              <encoding>false</encoding>
+              <assertions>true</assertions>
+              <subresults>true</subresults>
+              <responseData>false</responseData>
+              <samplerData>false</samplerData>
+              <xml>false</xml>
+              <fieldNames>true</fieldNames>
+              <responseHeaders>false</responseHeaders>
+              <requestHeaders>false</requestHeaders>
+              <responseDataOnError>false</responseDataOnError>
+              <saveAssertionResultsFailureMessage>true</saveAssertionResultsFailureMessage>
+              <assertionsResultsToSave>0</assertionsResultsToSave>
+              <bytes>true</bytes>
+              <sentBytes>true</sentBytes>
+              <url>true</url>
+              <threadCounts>true</threadCounts>
+              <idleTime>true</idleTime>
+              <connectTime>true</connectTime>
+            </value>
+          </objProp>
+          <stringProp name="filename">C:\Users\tagli\Desktop\Jmeter Tests\Teste_APIs_Geek.jmx</stringProp>
+        </ResultCollector>
+        <hashTree/>
+      </hashTree>
+    </hashTree>
+  </hashTree>
+</jmeterTestPlan>
+1762298675399,179,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-1,text,true,,2959,108,5,5,http://swapi.tech/,179,0,8
+1762298675548,169,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-2,text,true,,2959,108,6,6,http://swapi.tech/,169,0,7
+1762298675702,235,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-3,text,true,,2951,108,7,7,http://swapi.tech/,235,0,8
+1762298675848,147,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-4,text,true,,2950,108,8,8,http://swapi.tech/,147,0,7
+1762298676083,65,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-1,text,true,,18008,216,9,9,https://pokeapi.co/,22,0,8
+1762298676083,22,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-1,,true,,518,108,9,9,http://pokeapi.co/,22,0,8
+1762298676105,43,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-1,text,true,,17490,108,9,9,https://pokeapi.co/,42,0,22
+1762298675998,156,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-5,text,true,,2951,108,9,9,http://swapi.tech/,156,0,8
+1762298676219,54,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-2,text,true,,18002,216,10,10,https://pokeapi.co/,20,0,7
+1762298676219,20,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-2,,true,,514,108,10,10,http://pokeapi.co/,20,0,7
+1762298676239,34,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-2,text,true,,17488,108,10,10,https://pokeapi.co/,33,0,19
+1762298676149,150,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-6,text,true,,2950,108,10,10,http://swapi.tech/,150,0,7
+1762298676299,154,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-7,text,true,,2951,108,11,11,http://swapi.tech/,154,0,7
+1762298676446,54,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-3,text,true,,18014,216,11,11,https://pokeapi.co/,18,0,8
+1762298676446,18,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-3,,true,,520,108,11,11,http://pokeapi.co/,18,0,8
+1762298676464,36,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-3,text,true,,17494,108,11,11,https://pokeapi.co/,35,0,21
+1762298676496,49,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-4,text,true,,18006,216,11,11,https://pokeapi.co/,17,0,8
+1762298676496,17,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-4,,true,,512,108,11,11,http://pokeapi.co/,17,0,8
+1762298676513,32,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-4,text,true,,17494,108,11,11,https://pokeapi.co/,31,0,17
+1762298676451,148,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-8,text,true,,2950,108,12,12,http://swapi.tech/,145,0,7
+1762298676656,56,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-5,text,true,,18000,216,13,13,https://pokeapi.co/,19,0,8
+1762298676656,19,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-5,,true,,514,108,13,13,http://pokeapi.co/,19,0,8
+1762298676675,37,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-5,text,true,,17486,108,13,13,https://pokeapi.co/,36,0,21
+1762298676601,148,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-9,text,true,,2950,108,13,13,http://swapi.tech/,148,0,8
+1762298676650,143,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-1,text,true,,75605,234,13,13,https://rickandmortyapi.com/,74,0,56
+1762298676650,74,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-1,text,true,,277,117,13,13,http://rickandmortyapi.com/,74,0,56
+1762298676724,69,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-1,text,true,,75328,117,13,13,https://rickandmortyapi.com/,42,0,28
+1762298676803,54,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-6,text,true,,18004,216,14,14,https://pokeapi.co/,19,0,7
+1762298676803,19,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-6,,true,,522,108,14,14,http://pokeapi.co/,19,0,7
+1762298676823,34,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-6,text,true,,17482,108,14,14,https://pokeapi.co/,33,0,18
+1762298676775,101,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-2,text,true,,75605,234,14,14,https://rickandmortyapi.com/,29,0,13
+1762298676775,29,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-2,text,true,,277,117,14,14,http://rickandmortyapi.com/,29,0,13
+1762298676804,72,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-2,text,true,,75328,117,14,14,https://rickandmortyapi.com/,45,0,29
+1762298676750,153,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-10,text,true,,2950,108,14,14,http://swapi.tech/,153,0,8
+1762298676956,50,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-7,text,true,,18002,216,15,15,https://pokeapi.co/,18,0,8
+1762298676956,18,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-7,,true,,516,108,15,15,http://pokeapi.co/,18,0,8
+1762298676974,32,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-7,text,true,,17486,108,15,15,https://pokeapi.co/,31,0,18
+1762298676902,147,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-11,text,true,,2950,108,15,15,http://swapi.tech/,147,0,7
+1762298677002,107,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-3,text,true,,75605,234,15,15,https://rickandmortyapi.com/,28,0,13
+1762298677002,28,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-3,text,true,,277,117,15,15,http://rickandmortyapi.com/,28,0,13
+1762298677030,79,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-3,text,true,,75328,117,15,15,https://rickandmortyapi.com/,52,0,28
+1762298677047,95,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-4,text,true,,75605,234,15,15,https://rickandmortyapi.com/,27,0,13
+1762298677047,27,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-4,text,true,,277,117,15,15,http://rickandmortyapi.com/,27,0,13
+1762298677074,68,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-4,text,true,,75328,117,15,15,https://rickandmortyapi.com/,42,0,28
+1762298677101,50,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-8,text,true,,18006,216,16,16,https://pokeapi.co/,19,0,8
+1762298677101,19,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-8,,true,,514,108,16,16,http://pokeapi.co/,19,0,8
+1762298677120,31,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-8,text,true,,17492,108,16,16,https://pokeapi.co/,30,0,18
+1762298677051,146,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-12,text,true,,2950,108,16,16,http://swapi.tech/,146,0,8
+1762298677251,52,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-9,text,true,,17998,216,17,17,https://pokeapi.co/,19,0,8
+1762298677251,19,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-9,,true,,512,108,17,17,http://pokeapi.co/,19,0,8
+1762298677270,33,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-9,text,true,,17486,108,17,17,https://pokeapi.co/,31,0,18
+1762298677213,97,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-5,text,true,,75605,234,17,17,https://rickandmortyapi.com/,28,0,13
+1762298677213,28,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-5,text,true,,277,117,17,17,http://rickandmortyapi.com/,28,0,13
+1762298677241,69,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-5,text,true,,75328,117,17,17,https://rickandmortyapi.com/,41,0,28
+1762298677199,145,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-13,text,true,,2950,108,17,17,http://swapi.tech/,145,0,8
+1762298677357,98,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-6,text,true,,75605,234,18,18,https://rickandmortyapi.com/,30,0,13
+1762298677357,30,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-6,text,true,,277,117,18,18,http://rickandmortyapi.com/,30,0,13
+1762298677387,68,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-6,text,true,,75328,117,18,18,https://rickandmortyapi.com/,41,0,27
+1762298677404,55,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-10,text,true,,18004,216,18,18,https://pokeapi.co/,19,0,7
+1762298677404,19,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-10,,true,,514,108,18,18,http://pokeapi.co/,19,0,7
+1762298677423,36,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-10,text,true,,17490,108,18,18,https://pokeapi.co/,35,0,21
+1762298677353,157,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-14,text,true,,2951,108,18,18,http://swapi.tech/,157,0,7
+1762298677506,96,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-7,text,true,,75605,234,19,19,https://rickandmortyapi.com/,29,0,13
+1762298677506,29,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-7,text,true,,277,117,19,19,http://rickandmortyapi.com/,29,0,13
+1762298677535,67,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-7,text,true,,75328,117,19,19,https://rickandmortyapi.com/,41,0,27
+1762298677550,54,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-11,text,true,,18004,216,19,19,https://pokeapi.co/,17,0,6
+1762298677550,17,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-11,,true,,512,108,19,19,http://pokeapi.co/,17,0,6
+1762298677567,37,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-11,text,true,,17492,108,19,19,https://pokeapi.co/,35,0,22
+1762298677653,101,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-8,text,true,,75605,234,20,20,https://rickandmortyapi.com/,29,0,13
+1762298677653,29,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-8,text,true,,277,117,20,20,http://rickandmortyapi.com/,29,0,13
+1762298677682,72,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-8,text,true,,75328,117,20,20,https://rickandmortyapi.com/,45,0,29
+1762298677699,60,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-12,text,true,,17998,216,20,20,https://pokeapi.co/,21,0,7
+1762298677699,21,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-12,,true,,514,108,20,20,http://pokeapi.co/,21,0,7
+1762298677720,39,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-12,text,true,,17484,108,20,20,https://pokeapi.co/,38,0,20
+1762298677294,467,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-1,text,true,,5841,234,20,20,https://hp-api.onrender.com/,242,0,46
+1762298677294,242,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-1,text,true,,364,117,20,20,http://hp-api.onrender.com/,242,0,46
+1762298677536,225,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-1,text,true,,5477,117,20,20,https://hp-api.onrender.com/,225,0,17
+1762298677501,293,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-15,text,true,,2951,108,20,20,http://swapi.tech/,293,0,6
+1762298677652,144,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-16,text,true,,2950,108,20,20,http://swapi.tech/,144,0,7
+1762298677377,472,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-2,text,true,,5841,234,20,20,https://hp-api.onrender.com/,234,0,8
+1762298677377,234,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-2,text,true,,364,117,20,20,http://hp-api.onrender.com/,234,0,8
+1762298677612,237,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-2,text,true,,5477,117,20,20,https://hp-api.onrender.com/,237,0,20
+1762298677804,97,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-9,text,true,,75605,234,21,21,https://rickandmortyapi.com/,29,0,13
+1762298677804,29,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-9,text,true,,277,117,21,21,http://rickandmortyapi.com/,29,0,13
+1762298677833,68,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-9,text,true,,75328,117,21,21,https://rickandmortyapi.com/,41,0,27
+1762298677846,58,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-13,text,true,,17998,216,21,21,https://pokeapi.co/,21,0,7
+1762298677846,21,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-13,,true,,518,108,21,21,http://pokeapi.co/,21,0,7
+1762298677867,37,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-13,text,true,,17480,108,21,21,https://pokeapi.co/,36,0,20
+1762298677801,149,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-17,text,true,,2950,108,21,21,http://swapi.tech/,149,0,6
+1762298677643,396,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-4,text,true,,5841,234,21,21,https://hp-api.onrender.com/,189,0,8
+1762298677643,189,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-4,text,true,,364,117,21,21,http://hp-api.onrender.com/,189,0,8
+1762298677832,207,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-4,text,true,,5477,117,21,21,https://hp-api.onrender.com/,207,0,20
+1762298677609,443,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-3,text,true,,5841,234,22,22,https://hp-api.onrender.com/,184,0,8
+1762298677609,184,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-3,text,true,,364,117,22,22,http://hp-api.onrender.com/,184,0,8
+1762298677793,259,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-3,text,true,,5477,117,22,22,https://hp-api.onrender.com/,259,0,20
+1762298677961,97,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-10,text,true,,75605,234,22,22,https://rickandmortyapi.com/,29,0,13
+1762298677961,29,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-10,text,true,,277,117,22,22,http://rickandmortyapi.com/,29,0,13
+1762298677990,68,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-10,text,true,,75328,117,22,22,https://rickandmortyapi.com/,41,0,27
+1762298678011,52,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-14,text,true,,17998,216,22,22,https://pokeapi.co/,18,0,7
+1762298678011,18,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-14,,true,,506,108,22,22,http://pokeapi.co/,18,0,7
+1762298678029,34,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-14,text,true,,17492,108,22,22,https://pokeapi.co/,33,0,18
+1762298677951,151,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-18,text,true,,2950,108,22,22,http://swapi.tech/,147,0,7
+1762298677811,387,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-5,text,true,,5841,234,22,22,https://hp-api.onrender.com/,191,0,7
+1762298677811,191,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-5,text,true,,364,117,22,22,http://hp-api.onrender.com/,191,0,7
+1762298678002,196,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-5,text,true,,5477,117,22,22,https://hp-api.onrender.com/,196,0,20
+1762298678105,98,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-11,text,true,,75605,234,23,23,https://rickandmortyapi.com/,27,0,11
+1762298678105,27,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-11,text,true,,277,117,23,23,http://rickandmortyapi.com/,27,0,11
+1762298678132,71,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-11,text,true,,75328,117,23,23,https://rickandmortyapi.com/,44,0,28
+1762298678101,158,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-19,text,true,,2951,108,23,23,http://swapi.tech/,158,0,7
+1762298678263,70,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-1,text,true,,6646,238,23,23,https://anapioficeandfire.com/,28,0,6
+1762298678263,28,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-1,,true,,543,119,23,23,http://anapioficeandfire.com/,28,0,6
+1762298678291,42,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-1,text,true,,6103,119,23,23,https://anapioficeandfire.com/,41,0,20
+1762298678298,51,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-16,text,true,,18006,216,23,23,https://pokeapi.co/,18,0,7
+1762298678298,18,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-16,,true,,514,108,23,23,http://pokeapi.co/,18,0,7
+1762298678317,32,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-16,text,true,,17492,108,23,23,https://pokeapi.co/,31,0,17
+1762298678294,59,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-15,text,true,,18008,216,24,24,https://pokeapi.co/,20,0,8
+1762298678294,20,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-15,,true,,514,108,24,24,http://pokeapi.co/,20,0,8
+1762298678314,39,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-15,text,true,,17494,108,24,24,https://pokeapi.co/,38,0,20
+1762298678260,99,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-12,text,true,,75605,234,24,24,https://rickandmortyapi.com/,28,0,12
+1762298678260,28,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-12,text,true,,277,117,24,24,http://rickandmortyapi.com/,28,0,12
+1762298678288,71,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-12,text,true,,75328,117,24,24,https://rickandmortyapi.com/,43,0,28
+1762298678251,151,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-20,text,true,,2951,108,24,24,http://swapi.tech/,151,0,7
+1762298678350,71,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-2,text,true,,6656,238,24,24,https://anapioficeandfire.com/,34,0,9
+1762298678350,34,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-2,,true,,549,119,24,24,http://anapioficeandfire.com/,34,0,9
+1762298678385,36,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-2,text,true,,6107,119,24,24,https://anapioficeandfire.com/,36,0,22
+1762298678406,96,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-13,text,true,,75605,234,24,24,https://rickandmortyapi.com/,28,0,12
+1762298678406,28,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-13,text,true,,277,117,24,24,http://rickandmortyapi.com/,28,0,12
+1762298678434,68,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-13,text,true,,75328,117,24,24,https://rickandmortyapi.com/,41,0,27
+1762298678451,55,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-17,text,true,,17992,216,25,25,https://pokeapi.co/,20,0,7
+1762298678451,20,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-17,,true,,512,108,25,25,http://pokeapi.co/,20,0,7
+1762298678471,35,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-17,text,true,,17480,108,25,25,https://pokeapi.co/,34,0,19
+1762298678104,403,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-7,text,true,,5841,234,25,25,https://hp-api.onrender.com/,195,0,7
+1762298678104,195,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-7,text,true,,364,117,25,25,http://hp-api.onrender.com/,195,0,7
+1762298678300,207,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-7,text,true,,5477,117,25,25,https://hp-api.onrender.com/,207,0,19
+1762298678401,157,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-21,text,true,,2951,108,25,25,http://swapi.tech/,157,0,7
+1762298678541,51,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-4,text,true,,6642,238,25,25,https://anapioficeandfire.com/,17,0,7
+1762298678541,17,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-4,,true,,541,119,25,25,http://anapioficeandfire.com/,17,0,7
+1762298678558,34,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-4,text,true,,6101,119,25,25,https://anapioficeandfire.com/,34,0,19
+1762298677955,655,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-6,text,true,,5841,234,25,25,https://hp-api.onrender.com/,366,0,8
+1762298677955,366,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-6,text,true,,364,117,25,25,http://hp-api.onrender.com/,366,0,8
+1762298678321,289,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-6,text,true,,5477,117,25,25,https://hp-api.onrender.com/,289,0,20
+1762298678552,70,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-3,text,true,,6636,238,25,25,https://anapioficeandfire.com/,27,0,7
+1762298678552,27,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-3,,true,,539,119,25,25,http://anapioficeandfire.com/,27,0,7
+1762298678580,42,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-3,text,true,,6097,119,25,25,https://anapioficeandfire.com/,42,0,21
+1762298678255,379,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-8,text,true,,5841,234,25,25,https://hp-api.onrender.com/,187,0,8
+1762298678255,187,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-8,text,true,,364,117,25,25,http://hp-api.onrender.com/,187,0,8
+1762298678442,192,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-8,text,true,,5477,117,25,25,https://hp-api.onrender.com/,192,0,19
+1762298678604,54,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-18,text,true,,17996,216,26,26,https://pokeapi.co/,20,0,8
+1762298678604,20,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-18,,true,,508,108,26,26,http://pokeapi.co/,20,0,8
+1762298678624,34,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-18,text,true,,17488,108,26,26,https://pokeapi.co/,32,0,19
+1762298678564,102,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-14,text,true,,75605,234,26,26,https://rickandmortyapi.com/,30,0,13
+1762298678564,30,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-14,text,true,,277,117,26,26,http://rickandmortyapi.com/,30,0,13
+1762298678594,72,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-14,text,true,,75328,117,26,26,https://rickandmortyapi.com/,44,0,29
+1762298678552,146,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-22,text,true,,2950,108,26,26,http://swapi.tech/,146,0,7
+1762298678699,54,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-5,text,true,,6644,238,26,26,https://anapioficeandfire.com/,18,0,7
+1762298678699,18,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-5,,true,,545,119,26,26,http://anapioficeandfire.com/,18,0,7
+1762298678717,36,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-5,text,true,,6099,119,26,26,https://anapioficeandfire.com/,36,0,21
+1762298678761,57,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-19,text,true,,18010,216,27,27,https://pokeapi.co/,19,0,7
+1762298678761,19,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-19,,true,,514,108,27,27,http://pokeapi.co/,19,0,7
+1762298678780,38,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-19,text,true,,17496,108,27,27,https://pokeapi.co/,37,0,18
+1762298678703,144,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-23,text,true,,2950,108,27,27,http://swapi.tech/,144,0,7
+1762298678850,101,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-16,text,true,,75605,234,28,28,https://rickandmortyapi.com/,29,0,13
+1762298678850,29,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-16,text,true,,277,117,28,28,http://rickandmortyapi.com/,29,0,13
+1762298678879,72,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-16,text,true,,75328,117,28,28,https://rickandmortyapi.com/,44,0,29
+1762298678559,395,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-10,text,true,,5841,234,28,28,https://hp-api.onrender.com/,189,0,7
+1762298678559,189,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-10,text,true,,364,117,28,28,http://hp-api.onrender.com/,189,0,7
+1762298678748,206,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-10,text,true,,5477,117,28,28,https://hp-api.onrender.com/,206,0,18
+1762298678903,53,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-20,text,true,,18004,216,28,28,https://pokeapi.co/,18,0,6
+1762298678903,18,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-20,,true,,518,108,28,28,http://pokeapi.co/,18,0,6
+1762298678921,35,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-20,text,true,,17486,108,28,28,https://pokeapi.co/,34,0,18
+1762298678854,107,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-15,text,true,,75605,234,28,28,https://rickandmortyapi.com/,28,0,13
+1762298678854,28,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-15,text,true,,277,117,28,28,http://rickandmortyapi.com/,28,0,13
+1762298678882,79,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-15,text,true,,75328,117,28,28,https://rickandmortyapi.com/,53,0,29
+1762298678833,137,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-1,text,true,,2950,108,28,28,http://swapi.tech/,137,0,0
+1762298678850,147,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-24,text,true,,2950,108,28,28,http://swapi.tech/,147,0,7
+1762298678403,604,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-9,text,true,,5841,234,28,28,https://hp-api.onrender.com/,381,0,7
+1762298678403,381,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-9,text,true,,364,117,28,28,http://hp-api.onrender.com/,381,0,7
+1762298678784,223,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-9,text,true,,5477,117,28,28,https://hp-api.onrender.com/,223,0,21
+1762298678921,140,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-2,text,true,,2950,108,28,28,http://swapi.tech/,140,0,0
+1762298679007,64,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-7,text,true,,6648,238,28,28,https://anapioficeandfire.com/,21,0,7
+1762298679007,21,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-7,,true,,543,119,28,28,http://anapioficeandfire.com/,21,0,7
+1762298679028,43,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-7,text,true,,6105,119,28,28,https://anapioficeandfire.com/,42,0,21
+1762298679008,98,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-17,text,true,,75605,234,29,29,https://rickandmortyapi.com/,29,0,13
+1762298679008,29,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-17,text,true,,277,117,29,29,http://rickandmortyapi.com/,29,0,13
+1762298679038,68,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-17,text,true,,75328,117,29,29,https://rickandmortyapi.com/,42,0,27
+1762298679059,59,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-21,text,true,,17990,216,29,29,https://pokeapi.co/,19,0,8
+1762298679059,19,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-21,,true,,508,108,29,29,http://pokeapi.co/,19,0,8
+1762298679078,40,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-21,text,true,,17482,108,29,29,https://pokeapi.co/,39,0,20
+1762298678704,439,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-11,text,true,,5841,234,29,29,https://hp-api.onrender.com/,197,0,7
+1762298678704,197,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-11,text,true,,364,117,29,29,http://hp-api.onrender.com/,197,0,7
+1762298678902,241,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-11,text,true,,5477,117,29,29,https://hp-api.onrender.com/,241,0,19
+1762298679111,67,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-6,text,true,,6632,238,29,29,https://anapioficeandfire.com/,30,0,8
+1762298679111,30,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-6,,true,,539,119,29,29,http://anapioficeandfire.com/,30,0,8
+1762298679141,37,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-6,text,true,,6093,119,29,29,https://anapioficeandfire.com/,37,0,20
+1762298679005,177,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-25,text,true,,2951,108,29,29,http://swapi.tech/,173,0,8
+1762298679135,59,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-8,text,true,,6638,238,29,29,https://anapioficeandfire.com/,18,0,8
+1762298679135,18,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-8,,true,,537,119,29,29,http://anapioficeandfire.com/,18,0,8
+1762298679154,40,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-8,text,true,,6101,119,29,29,https://anapioficeandfire.com/,40,0,21
+1762298679093,137,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-4,text,true,,2950,108,29,29,http://swapi.tech/,137,0,0
+1762298679198,54,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-22,text,true,,18008,216,30,30,https://pokeapi.co/,19,0,8
+1762298679198,19,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-22,,true,,516,108,30,30,http://pokeapi.co/,19,0,8
+1762298679218,34,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-22,text,true,,17492,108,30,30,https://pokeapi.co/,33,0,17
+1762298679159,97,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-18,text,true,,75605,234,30,30,https://rickandmortyapi.com/,26,0,12
+1762298679159,26,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-18,text,true,,277,117,30,30,http://rickandmortyapi.com/,26,0,12
+1762298679186,70,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-18,text,true,,75328,117,30,30,https://rickandmortyapi.com/,42,0,28
+1762298679123,139,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-3,text,true,,2950,108,30,30,http://swapi.tech/,139,0,0
+1762298678860,414,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-12,text,true,,5841,234,30,30,https://hp-api.onrender.com/,204,0,7
+1762298678860,204,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-12,text,true,,364,117,30,30,http://hp-api.onrender.com/,204,0,7
+1762298679064,210,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-12,text,true,,5477,117,30,30,https://hp-api.onrender.com/,210,0,18
+1762298679151,145,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-26,text,true,,2950,108,30,30,http://swapi.tech/,145,0,7
+1762298679254,139,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-5,text,true,,2950,108,30,30,http://swapi.tech/,139,0,0
+1762298679349,51,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-23,text,true,,17990,216,30,30,https://pokeapi.co/,18,0,7
+1762298679349,18,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-23,,true,,504,108,30,30,http://pokeapi.co/,18,0,7
+1762298679367,33,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-23,text,true,,17486,108,30,30,https://pokeapi.co/,32,0,19
+1762298679320,101,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-19,text,true,,75605,234,31,31,https://rickandmortyapi.com/,30,0,12
+1762298679320,30,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-19,text,true,,277,117,31,31,http://rickandmortyapi.com/,30,0,12
+1762298679350,71,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-19,text,true,,75328,117,31,31,https://rickandmortyapi.com/,45,0,27
+1762298679301,145,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-27,text,true,,2950,108,31,31,http://swapi.tech/,145,0,8
+1762298679003,444,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-13,text,true,,5841,234,31,31,https://hp-api.onrender.com/,203,0,8
+1762298679003,203,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-13,text,true,,364,117,31,31,http://hp-api.onrender.com/,203,0,8
+1762298679206,241,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-13,text,true,,5477,117,31,31,https://hp-api.onrender.com/,241,0,20
+1762298679471,26,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-1,text,true,,18008,216,31,31,https://pokeapi.co/,11,0,0
+1762298679471,11,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-1,,true,,518,108,31,31,http://pokeapi.co/,11,0,0
+1762298679482,15,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-1,text,true,,17490,108,31,31,https://pokeapi.co/,14,0,0
+1762298679457,55,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-10,text,true,,6642,238,31,31,https://anapioficeandfire.com/,18,0,6
+1762298679457,18,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-10,,true,,545,119,31,31,http://anapioficeandfire.com/,18,0,6
+1762298679475,37,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-10,text,true,,6097,119,31,31,https://anapioficeandfire.com/,37,0,22
+1762298679497,52,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-24,text,true,,18000,216,31,31,https://pokeapi.co/,18,0,7
+1762298679497,18,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-24,,true,,516,108,31,31,http://pokeapi.co/,18,0,7
+1762298679515,34,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-24,text,true,,17484,108,31,31,https://pokeapi.co/,33,0,19
+1762298679168,392,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-14,text,true,,5841,234,32,32,https://hp-api.onrender.com/,197,0,8
+1762298679168,197,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-14,text,true,,364,117,32,32,http://hp-api.onrender.com/,197,0,8
+1762298679365,195,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-14,text,true,,5477,117,32,32,https://hp-api.onrender.com/,195,0,19
+1762298679509,56,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-9,text,true,,6644,238,32,32,https://anapioficeandfire.com/,20,0,7
+1762298679509,20,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-9,,true,,543,119,32,32,http://anapioficeandfire.com/,20,0,7
+1762298679529,36,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-9,text,true,,6101,119,32,32,https://anapioficeandfire.com/,35,0,22
+1762298679459,111,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-20,text,true,,75605,234,32,32,https://rickandmortyapi.com/,32,0,13
+1762298679459,32,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-20,text,true,,277,117,32,32,http://rickandmortyapi.com/,32,0,13
+1762298679491,79,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-20,text,true,,75328,117,32,32,https://rickandmortyapi.com/,52,0,32
+1762298679563,30,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-2,text,true,,18006,216,32,32,https://pokeapi.co/,14,0,0
+1762298679563,14,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-2,,true,,518,108,32,32,http://pokeapi.co/,14,0,0
+1762298679577,16,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-2,text,true,,17488,108,32,32,https://pokeapi.co/,15,0,0
+1762298679453,197,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-28,text,true,,2951,108,32,32,http://swapi.tech/,197,0,7
+1762298679571,138,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-7,text,true,,2950,108,33,33,http://swapi.tech/,138,0,0
+1762298679644,69,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-11,text,true,,6638,238,33,33,https://anapioficeandfire.com/,31,0,8
+1762298679644,31,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-11,,true,,539,119,33,33,http://anapioficeandfire.com/,31,0,8
+1762298679675,38,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-11,text,true,,6099,119,33,33,https://anapioficeandfire.com/,37,0,21
+1762298679618,98,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-21,text,true,,75605,234,33,33,https://rickandmortyapi.com/,29,0,13
+1762298679618,29,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-21,text,true,,277,117,33,33,http://rickandmortyapi.com/,29,0,13
+1762298679648,68,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-21,text,true,,75328,117,33,33,https://rickandmortyapi.com/,41,0,27
+1762298679682,51,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-25,text,true,,18020,216,33,33,https://pokeapi.co/,18,0,7
+1762298679682,18,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-25,,true,,520,108,33,33,http://pokeapi.co/,18,0,7
+1762298679700,33,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-25,text,true,,17500,108,33,33,https://pokeapi.co/,32,0,17
+1762298679600,147,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-29,text,true,,2950,108,33,33,http://swapi.tech/,147,0,8
+1762298679732,28,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-4,text,true,,18004,216,33,33,https://pokeapi.co/,12,0,0
+1762298679732,12,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-4,,true,,516,108,33,33,http://pokeapi.co/,12,0,0
+1762298679744,16,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-4,text,true,,17488,108,33,33,https://pokeapi.co/,15,0,0
+1762298679762,28,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-3,text,true,,17998,216,33,33,https://pokeapi.co/,12,0,0
+1762298679762,12,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-3,,true,,514,108,33,33,http://pokeapi.co/,12,0,0
+1762298679774,16,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-3,text,true,,17484,108,33,33,https://pokeapi.co/,15,0,0
+1762298679679,139,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-6,text,true,,2954,108,33,33,http://swapi.tech/,139,0,0
+1762298679775,56,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-12,text,true,,6650,238,33,33,https://anapioficeandfire.com/,17,0,7
+1762298679775,17,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-12,,true,,549,119,33,33,http://anapioficeandfire.com/,17,0,7
+1762298679792,39,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-12,text,true,,6101,119,33,33,https://anapioficeandfire.com/,39,0,23
+1762298679695,137,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-8,text,true,,2954,108,33,33,http://swapi.tech/,137,0,0
+1762298679462,379,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-15,text,true,,5841,234,33,33,https://hp-api.onrender.com/,186,0,7
+1762298679462,186,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-15,text,true,,364,117,33,33,http://hp-api.onrender.com/,186,0,7
+1762298679648,193,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-15,text,true,,5477,117,33,33,https://hp-api.onrender.com/,192,0,18
+1762298679754,97,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-22,text,true,,75605,234,34,34,https://rickandmortyapi.com/,27,0,12
+1762298679754,27,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-22,text,true,,277,117,34,34,http://rickandmortyapi.com/,27,0,12
+1762298679781,70,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-22,text,true,,75328,117,34,34,https://rickandmortyapi.com/,44,0,29
+1762298679797,56,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-26,text,true,,17996,216,34,34,https://pokeapi.co/,19,0,8
+1762298679797,19,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-26,,true,,510,108,34,34,http://pokeapi.co/,19,0,8
+1762298679816,37,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-26,text,true,,17486,108,34,34,https://pokeapi.co/,35,0,19
+1762298679750,146,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-30,text,true,,2954,108,34,34,http://swapi.tech/,146,0,8
+1762298679456,464,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-16,text,true,,5841,234,34,34,https://hp-api.onrender.com/,245,0,7
+1762298679456,245,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-16,text,true,,364,117,34,34,http://hp-api.onrender.com/,245,0,7
+1762298679702,218,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-16,text,true,,5477,117,34,34,https://hp-api.onrender.com/,218,0,18
+1762298679895,27,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-5,text,true,,18000,216,34,34,https://pokeapi.co/,13,0,0
+1762298679895,13,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-5,,true,,512,108,34,34,http://pokeapi.co/,13,0,0
+1762298679908,14,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-5,text,true,,17488,108,34,34,https://pokeapi.co/,13,0,0
+1762298679608,389,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-17,text,true,,5841,234,34,34,https://hp-api.onrender.com/,203,0,7
+1762298679608,203,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-17,text,true,,364,117,34,34,http://hp-api.onrender.com/,203,0,7
+1762298679811,186,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-17,text,true,,5477,117,34,34,https://hp-api.onrender.com/,185,0,19
+1762298679901,98,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-23,text,true,,75605,234,34,34,https://rickandmortyapi.com/,28,0,12
+1762298679901,28,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-23,text,true,,277,117,34,34,http://rickandmortyapi.com/,28,0,12
+1762298679929,70,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-23,text,true,,75328,117,34,34,https://rickandmortyapi.com/,42,0,27
+1762298679956,53,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-13,text,true,,6650,238,35,35,https://anapioficeandfire.com/,20,0,8
+1762298679956,20,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-13,,true,,549,119,35,35,http://anapioficeandfire.com/,20,0,8
+1762298679976,33,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-13,text,true,,6101,119,35,35,https://anapioficeandfire.com/,33,0,21
+1762298679957,57,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-27,text,true,,17998,216,35,35,https://pokeapi.co/,18,0,6
+1762298679957,18,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-27,,true,,514,108,35,35,http://pokeapi.co/,18,0,6
+1762298679975,39,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-27,text,true,,17484,108,35,35,https://pokeapi.co/,38,0,21
+1762298679999,59,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-1,text,true,,75605,234,35,35,https://rickandmortyapi.com/,17,0,0
+1762298679999,17,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-1,text,true,,277,117,35,35,http://rickandmortyapi.com/,17,0,0
+1762298680016,42,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-1,text,true,,75328,117,35,35,https://rickandmortyapi.com/,14,0,0
+1762298679904,157,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-31,text,true,,2955,108,35,35,http://swapi.tech/,157,0,8
+1762298680061,53,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-14,text,true,,6634,238,35,35,https://anapioficeandfire.com/,19,0,7
+1762298680061,19,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-14,,true,,537,119,35,35,http://anapioficeandfire.com/,19,0,7
+1762298680080,34,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-14,text,true,,6097,119,35,35,https://anapioficeandfire.com/,34,0,19
+1762298680050,97,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-24,text,true,,75605,234,35,35,https://rickandmortyapi.com/,30,0,13
+1762298680050,30,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-24,text,true,,277,117,35,35,http://rickandmortyapi.com/,30,0,13
+1762298680080,67,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-24,text,true,,75328,117,35,35,https://rickandmortyapi.com/,41,0,27
+1762298680093,58,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-2,text,true,,75605,234,35,35,https://rickandmortyapi.com/,16,0,0
+1762298680093,16,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-2,text,true,,277,117,35,35,http://rickandmortyapi.com/,16,0,0
+1762298680109,42,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-2,text,true,,75328,117,35,35,https://rickandmortyapi.com/,14,0,0
+1762298680012,142,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-10,text,true,,2954,108,36,36,http://swapi.tech/,142,0,0
+1762298679757,406,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-18,text,true,,5841,234,36,36,https://hp-api.onrender.com/,205,0,7
+1762298679757,205,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-18,text,true,,364,117,36,36,http://hp-api.onrender.com/,205,0,7
+1762298679962,201,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-18,text,true,,5477,117,36,36,https://hp-api.onrender.com/,201,0,19
+1762298680150,54,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-28,text,true,,18002,216,36,36,https://pokeapi.co/,21,0,8
+1762298680150,21,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-28,,true,,510,108,36,36,http://pokeapi.co/,21,0,8
+1762298680171,33,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-28,text,true,,17492,108,36,36,https://pokeapi.co/,32,0,18
+1762298680066,139,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-9,text,true,,2954,108,36,36,http://swapi.tech/,139,0,0
+1762298680051,158,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-32,text,true,,2955,108,36,36,http://swapi.tech/,158,0,7
+1762298680210,27,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-7,text,true,,18008,216,36,36,https://pokeapi.co/,12,0,0
+1762298680210,12,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-7,,true,,512,108,36,36,http://pokeapi.co/,12,0,0
+1762298680222,15,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-7,text,true,,17496,108,36,36,https://pokeapi.co/,14,0,0
+1762298679922,374,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-19,text,true,,5841,234,36,36,https://hp-api.onrender.com/,187,0,7
+1762298679922,187,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-19,text,true,,364,117,36,36,http://hp-api.onrender.com/,187,0,7
+1762298680109,187,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-19,text,true,,5477,117,36,36,https://hp-api.onrender.com/,186,0,19
+1762298680249,55,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-29,text,true,,17996,216,37,37,https://pokeapi.co/,20,0,7
+1762298680249,20,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-29,,true,,506,108,37,37,http://pokeapi.co/,20,0,7
+1762298680269,35,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-29,text,true,,17490,108,37,37,https://pokeapi.co/,33,0,18
+1762298680261,57,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-4,text,true,,75605,234,37,37,https://rickandmortyapi.com/,16,0,0
+1762298680261,16,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-4,text,true,,277,117,37,37,http://rickandmortyapi.com/,16,0,0
+1762298680277,41,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-4,text,true,,75328,117,37,37,https://rickandmortyapi.com/,14,0,0
+1762298680234,94,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-25,text,true,,75605,234,37,37,https://rickandmortyapi.com/,28,0,13
+1762298680234,28,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-25,text,true,,277,117,37,37,http://rickandmortyapi.com/,28,0,13
+1762298680262,66,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-25,text,true,,75328,117,37,37,https://rickandmortyapi.com/,39,0,26
+1762298680318,24,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-6,text,true,,18002,216,37,37,https://pokeapi.co/,11,0,0
+1762298680318,11,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-6,,true,,520,108,37,37,http://pokeapi.co/,11,0,0
+1762298680329,13,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-6,text,true,,17482,108,37,37,https://pokeapi.co/,12,0,0
+1762298680291,58,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-3,text,true,,75605,234,37,37,https://rickandmortyapi.com/,17,0,0
+1762298680291,17,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-3,text,true,,277,117,37,37,http://rickandmortyapi.com/,17,0,0
+1762298680308,41,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-3,text,true,,75328,117,37,37,https://rickandmortyapi.com/,15,0,0
+1762298680214,139,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-11,text,true,,2954,108,37,37,http://swapi.tech/,135,0,0
+1762298680202,153,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-33,text,true,,2955,108,37,37,http://swapi.tech/,153,0,7
+1762298680332,26,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-8,text,true,,18004,216,37,37,https://pokeapi.co/,12,0,0
+1762298680332,12,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-8,,true,,514,108,37,37,http://pokeapi.co/,12,0,0
+1762298680344,14,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-8,text,true,,17490,108,37,37,https://pokeapi.co/,13,0,0
+1762298680342,58,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-15,text,true,,6646,238,37,37,https://anapioficeandfire.com/,17,0,7
+1762298680342,17,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-15,,true,,557,119,37,37,http://anapioficeandfire.com/,17,0,7
+1762298680360,40,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-15,text,true,,6089,119,37,37,https://anapioficeandfire.com/,40,0,20
+1762298680396,55,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-30,text,true,,17998,216,37,37,https://pokeapi.co/,18,0,7
+1762298680354,100,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-26,text,true,,75605,234,38,38,https://rickandmortyapi.com/,29,0,13
+1762298680396,18,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-30,,true,,512,108,37,37,http://pokeapi.co/,18,0,7
+1762298680415,36,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-30,text,true,,17486,108,37,37,https://pokeapi.co/,35,0,19
+1762298680354,29,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-26,text,true,,277,117,38,38,http://rickandmortyapi.com/,29,0,13
+1762298680383,71,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-26,text,true,,75328,117,38,38,https://rickandmortyapi.com/,43,0,29
+1762298680332,140,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-12,text,true,,2954,108,38,38,http://swapi.tech/,140,0,0
+1762298680421,51,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-16,text,true,,6644,238,38,38,https://anapioficeandfire.com/,17,0,7
+1762298680421,17,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-16,,true,,543,119,38,38,http://anapioficeandfire.com/,17,0,7
+1762298680438,34,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-16,text,true,,6101,119,38,38,https://anapioficeandfire.com/,34,0,20
+1762298680071,402,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-20,text,true,,5841,234,38,38,https://hp-api.onrender.com/,181,0,7
+1762298680071,181,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-20,text,true,,364,117,38,38,http://hp-api.onrender.com/,181,0,7
+1762298680252,221,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-20,text,true,,5477,117,38,38,https://hp-api.onrender.com/,221,0,19
+1762298680423,58,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-5,text,true,,75605,234,38,38,https://rickandmortyapi.com/,16,0,0
+1762298680423,16,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-5,text,true,,277,117,38,38,http://rickandmortyapi.com/,16,0,0
+1762298680439,42,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-5,text,true,,75328,117,38,38,https://rickandmortyapi.com/,16,0,0
+1762298680351,166,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-34,text,true,,2955,108,38,38,http://swapi.tech/,166,0,7
+1762298680498,56,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-17,text,true,,6638,238,38,38,https://anapioficeandfire.com/,18,0,7
+1762298680498,18,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-17,,true,,545,119,38,38,http://anapioficeandfire.com/,18,0,7
+1762298680517,37,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-17,text,true,,6093,119,38,38,https://anapioficeandfire.com/,36,0,21
+1762298680514,97,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-27,text,true,,75605,234,39,39,https://rickandmortyapi.com/,29,0,14
+1762298680514,29,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-27,text,true,,277,117,39,39,http://rickandmortyapi.com/,29,0,14
+1762298680543,68,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-27,text,true,,75328,117,39,39,https://rickandmortyapi.com/,42,0,28
+1762298680563,53,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-31,text,true,,17998,216,39,39,https://pokeapi.co/,21,0,6
+1762298680563,21,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-31,,true,,510,108,39,39,http://pokeapi.co/,21,0,6
+1762298680584,32,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-31,text,true,,17488,108,39,39,https://pokeapi.co/,31,0,18
+1762298680216,417,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-21,text,true,,5841,234,39,39,https://hp-api.onrender.com/,203,0,7
+1762298680216,203,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-21,text,true,,364,117,39,39,http://hp-api.onrender.com/,203,0,7
+1762298680419,214,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-21,text,true,,5477,117,39,39,https://hp-api.onrender.com/,213,0,19
+1762298680510,136,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-13,text,true,,2954,108,39,39,http://swapi.tech/,136,0,0
+1762298680501,148,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-35,text,true,,2954,108,39,39,http://swapi.tech/,148,0,7
+1762298680655,26,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-10,text,true,,18020,216,39,39,https://pokeapi.co/,12,0,0
+1762298680655,12,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-10,,true,,524,108,39,39,http://pokeapi.co/,12,0,0
+1762298680667,14,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-10,text,true,,17496,108,39,39,https://pokeapi.co/,13,0,0
+1762298680706,26,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-9,text,true,,18010,216,39,39,https://pokeapi.co/,12,0,0
+1762298680706,12,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-9,,true,,514,108,39,39,http://pokeapi.co/,12,0,0
+1762298680718,14,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-9,text,true,,17496,108,39,39,https://pokeapi.co/,13,0,0
+1762298680664,76,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-18,text,true,,6644,238,39,39,https://anapioficeandfire.com/,39,0,8
+1762298680664,39,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-18,,true,,543,119,39,39,http://anapioficeandfire.com/,39,0,8
+1762298680703,37,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-18,text,true,,6101,119,39,39,https://anapioficeandfire.com/,37,0,20
+1762298680352,392,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-22,text,true,,5841,234,39,39,https://hp-api.onrender.com/,186,0,6
+1762298680352,186,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-22,text,true,,364,117,39,39,http://hp-api.onrender.com/,186,0,6
+1762298680539,205,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-22,text,true,,5477,117,39,39,https://hp-api.onrender.com/,205,0,24
+1762298680616,136,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-14,text,true,,2954,108,40,40,http://swapi.tech/,133,0,0
+1762298680710,56,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-32,text,true,,18004,216,40,40,https://pokeapi.co/,17,0,7
+1762298680710,17,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-32,,true,,512,108,40,40,http://pokeapi.co/,17,0,7
+1762298680728,38,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-32,text,true,,17492,108,40,40,https://pokeapi.co/,36,0,20
+1762298680738,56,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-7,text,true,,75605,234,40,40,https://rickandmortyapi.com/,16,0,0
+1762298680738,16,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-7,text,true,,277,117,40,40,http://rickandmortyapi.com/,16,0,0
+1762298680754,40,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-7,text,true,,75328,117,40,40,https://rickandmortyapi.com/,14,0,0
+1762298680706,96,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-28,text,true,,75605,234,40,40,https://rickandmortyapi.com/,27,0,12
+1762298680706,27,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-28,text,true,,277,117,40,40,http://rickandmortyapi.com/,27,0,12
+1762298680734,68,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-28,text,true,,75328,117,40,40,https://rickandmortyapi.com/,41,0,27
+1762298680652,159,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-36,text,true,,2959,108,40,40,http://swapi.tech/,159,0,8
+1762298680798,53,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-19,text,true,,6648,238,40,40,https://anapioficeandfire.com/,21,0,8
+1762298680798,21,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-19,,true,,549,119,40,40,http://anapioficeandfire.com/,21,0,8
+1762298680819,32,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-19,text,true,,6099,119,40,40,https://anapioficeandfire.com/,32,0,19
+1762298680854,26,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-11,text,true,,18002,216,40,40,https://pokeapi.co/,11,0,0
+1762298680854,11,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-11,,true,,514,108,40,40,http://pokeapi.co/,11,0,0
+1762298680865,15,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-11,text,true,,17488,108,40,40,https://pokeapi.co/,14,0,0
+1762298680842,55,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-6,text,true,,75605,234,40,40,https://rickandmortyapi.com/,16,0,0
+1762298680842,16,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-6,text,true,,277,117,40,40,http://rickandmortyapi.com/,16,0,0
+1762298680858,39,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-6,text,true,,75328,117,40,40,https://rickandmortyapi.com/,14,0,0
+1762298680805,97,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-29,text,true,,75605,234,41,41,https://rickandmortyapi.com/,28,0,12
+1762298680805,28,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-29,text,true,,277,117,41,41,http://rickandmortyapi.com/,28,0,12
+1762298680833,69,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-29,text,true,,75328,117,41,41,https://rickandmortyapi.com/,42,0,28
+1762298680501,405,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-23,text,true,,5841,234,41,41,https://hp-api.onrender.com/,195,0,7
+1762298680501,195,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-23,text,true,,364,117,41,41,http://hp-api.onrender.com/,195,0,7
+1762298680696,210,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-23,text,true,,5477,117,41,41,https://hp-api.onrender.com/,209,0,20
+1762298680857,53,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-33,text,true,,18000,216,41,41,https://pokeapi.co/,18,0,6
+1762298680857,18,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-33,,true,,508,108,41,41,http://pokeapi.co/,18,0,6
+1762298680875,35,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-33,text,true,,17492,108,41,41,https://pokeapi.co/,34,0,17
+1762298680859,58,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-8,text,true,,75605,234,41,41,https://rickandmortyapi.com/,15,0,0
+1762298680859,15,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-8,text,true,,277,117,41,41,http://rickandmortyapi.com/,15,0,0
+1762298680874,43,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-8,text,true,,75328,117,41,41,https://rickandmortyapi.com/,15,0,0
+1762298680559,384,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-1,text,true,,5841,234,41,41,https://hp-api.onrender.com/,181,0,0
+1762298680559,181,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-1,text,true,,364,117,41,41,http://hp-api.onrender.com/,181,0,0
+1762298680740,203,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-1,text,true,,5477,117,41,41,https://hp-api.onrender.com/,203,0,0
+1762298680802,159,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-37,text,true,,2959,108,41,41,http://swapi.tech/,159,0,6
+1762298680973,27,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-12,text,true,,18004,216,41,41,https://pokeapi.co/,12,0,0
+1762298680973,12,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-12,,true,,514,108,41,41,http://pokeapi.co/,12,0,0
+1762298680985,15,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-12,text,true,,17490,108,41,41,https://pokeapi.co/,14,0,0
+1762298680652,365,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-2,text,true,,5841,234,41,41,https://hp-api.onrender.com/,172,0,0
+1762298680652,172,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-2,text,true,,364,117,41,41,http://hp-api.onrender.com/,172,0,0
+1762298680824,193,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-2,text,true,,5477,117,41,41,https://hp-api.onrender.com/,193,0,0
+1762298680648,387,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-24,text,true,,5841,234,41,41,https://hp-api.onrender.com/,191,0,8
+1762298680648,191,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-24,text,true,,364,117,41,41,http://hp-api.onrender.com/,191,0,8
+1762298680839,196,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-24,text,true,,5477,117,41,41,https://hp-api.onrender.com/,195,0,17
+1762298680900,137,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-15,text,true,,2958,108,41,41,http://swapi.tech/,137,0,0
+1762298680975,68,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-20,text,true,,6642,238,41,41,https://anapioficeandfire.com/,19,0,7
+1762298680975,19,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-20,,true,,543,119,41,41,http://anapioficeandfire.com/,19,0,7
+1762298680994,49,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-20,text,true,,6099,119,41,41,https://anapioficeandfire.com/,48,0,23
+1762298680961,94,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-30,text,true,,75605,234,42,42,https://rickandmortyapi.com/,27,0,12
+1762298680961,27,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-30,text,true,,277,117,42,42,http://rickandmortyapi.com/,27,0,12
+1762298680988,67,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-30,text,true,,75328,117,42,42,https://rickandmortyapi.com/,41,0,27
+1762298681018,51,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-34,text,true,,17994,216,42,42,https://pokeapi.co/,17,0,6
+1762298681018,17,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-34,,true,,506,108,42,42,http://pokeapi.co/,17,0,6
+1762298681035,34,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-34,text,true,,17488,108,42,42,https://pokeapi.co/,33,0,19
+1762298680953,145,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-38,text,true,,2958,108,42,42,http://swapi.tech/,145,0,8
+1762298680973,138,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-16,text,true,,2958,108,42,42,http://swapi.tech/,138,0,0
+1762298681147,29,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-13,text,true,,18012,216,42,42,https://pokeapi.co/,10,0,0
+1762298681147,10,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-13,,true,,522,108,42,42,http://pokeapi.co/,10,0,0
+1762298681157,19,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-13,text,true,,17490,108,42,42,https://pokeapi.co/,17,0,0
+1762298681054,137,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-17,text,true,,2958,108,42,42,http://swapi.tech/,137,0,0
+1762298681133,66,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-21,text,true,,6654,238,42,42,https://anapioficeandfire.com/,30,0,8
+1762298681133,30,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-21,,true,,543,119,42,42,http://anapioficeandfire.com/,30,0,8
+1762298681163,36,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-21,text,true,,6111,119,42,42,https://anapioficeandfire.com/,35,0,19
+1762298681150,54,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-35,text,true,,17992,216,43,43,https://pokeapi.co/,17,0,7
+1762298681150,17,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-35,,true,,512,108,43,43,http://pokeapi.co/,17,0,7
+1762298681167,37,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-35,text,true,,17480,108,43,43,https://pokeapi.co/,36,0,20
+1762298680850,359,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-3,text,true,,5841,234,43,43,https://hp-api.onrender.com/,171,0,0
+1762298680850,171,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-3,text,true,,364,117,43,43,http://hp-api.onrender.com/,171,0,0
+1762298681021,188,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-3,text,true,,5477,117,43,43,https://hp-api.onrender.com/,187,0,0
+1762298681117,97,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-31,text,true,,75605,234,43,43,https://rickandmortyapi.com/,29,0,13
+1762298681117,29,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-31,text,true,,277,117,43,43,http://rickandmortyapi.com/,29,0,13
+1762298681146,68,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-31,text,true,,75328,117,43,43,https://rickandmortyapi.com/,41,0,27
+1762298680820,396,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-4,text,true,,5841,234,43,43,https://hp-api.onrender.com/,226,0,0
+1762298680820,226,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-4,text,true,,364,117,43,43,http://hp-api.onrender.com/,226,0,0
+1762298681046,170,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-4,text,true,,5477,117,43,43,https://hp-api.onrender.com/,170,0,0
+1762298681182,56,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-10,text,true,,75605,234,43,43,https://rickandmortyapi.com/,15,0,0
+1762298681182,15,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-10,text,true,,277,117,43,43,http://rickandmortyapi.com/,15,0,0
+1762298681197,41,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-10,text,true,,75328,117,43,43,https://rickandmortyapi.com/,15,0,0
+1762298680828,410,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-25,text,true,,5841,234,43,43,https://hp-api.onrender.com/,188,0,7
+1762298680828,188,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-25,text,true,,364,117,43,43,http://hp-api.onrender.com/,188,0,7
+1762298681016,222,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-25,text,true,,5477,117,43,43,https://hp-api.onrender.com/,222,0,19
+1762298681102,158,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-39,text,true,,2959,108,43,43,http://swapi.tech/,158,0,7
+1762298681254,27,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-14,text,true,,17996,216,43,43,https://pokeapi.co/,11,0,0
+1762298681254,11,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-14,,true,,508,108,43,43,http://pokeapi.co/,11,0,0
+1762298681265,16,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-14,text,true,,17488,108,43,43,https://pokeapi.co/,15,0,0
+1762298681233,58,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-9,text,true,,75605,234,43,43,https://rickandmortyapi.com/,16,0,0
+1762298681233,16,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-9,text,true,,277,117,43,43,http://rickandmortyapi.com/,16,0,0
+1762298681249,42,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-9,text,true,,75328,117,43,43,https://rickandmortyapi.com/,14,0,0
+1762298681245,56,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-22,text,true,,6652,238,43,43,https://anapioficeandfire.com/,20,0,8
+1762298681245,20,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-22,,true,,549,119,43,43,http://anapioficeandfire.com/,20,0,8
+1762298681265,36,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-22,text,true,,6103,119,43,43,https://anapioficeandfire.com/,35,0,19
+1762298680961,374,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-26,text,true,,5841,234,43,43,https://hp-api.onrender.com/,178,0,7
+1762298680961,178,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-26,text,true,,364,117,43,43,http://hp-api.onrender.com/,178,0,7
+1762298681139,196,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-26,text,true,,5477,117,43,43,https://hp-api.onrender.com/,196,0,21
+1762298680982,366,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-5,text,true,,5841,234,43,43,https://hp-api.onrender.com/,194,0,0
+1762298680982,194,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-5,text,true,,364,117,43,43,http://hp-api.onrender.com/,194,0,0
+1762298681176,172,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-5,text,true,,5477,117,43,43,https://hp-api.onrender.com/,172,0,0
+1762298681266,96,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-32,text,true,,75605,234,44,44,https://rickandmortyapi.com/,27,0,12
+1762298681266,27,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-32,text,true,,277,117,44,44,http://rickandmortyapi.com/,27,0,12
+1762298681293,69,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-32,text,true,,75328,117,44,44,https://rickandmortyapi.com/,42,0,28
+1762298681311,52,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-36,text,true,,18002,216,44,44,https://pokeapi.co/,18,0,6
+1762298681311,18,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-36,,true,,518,108,44,44,http://pokeapi.co/,18,0,6
+1762298681329,34,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-36,text,true,,17484,108,44,44,https://pokeapi.co/,32,0,19
+1762298681241,139,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-18,text,true,,2958,108,44,44,http://swapi.tech/,135,0,0
+1762298681253,147,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-40,text,true,,2958,108,44,44,http://swapi.tech/,147,0,7
+1762298681380,59,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-11,text,true,,75605,234,44,44,https://rickandmortyapi.com/,16,0,0
+1762298681380,16,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-11,text,true,,277,117,44,44,http://rickandmortyapi.com/,16,0,0
+1762298681397,42,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-11,text,true,,75328,117,44,44,https://rickandmortyapi.com/,15,0,0
+1762298681405,70,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-23,text,true,,6652,238,44,44,https://anapioficeandfire.com/,35,0,7
+1762298681405,35,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-23,,true,,551,119,44,44,http://anapioficeandfire.com/,35,0,7
+1762298681440,35,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-23,text,true,,6101,119,44,44,https://anapioficeandfire.com/,35,0,23
+1762298681456,30,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-1,text,true,,6638,238,44,44,https://anapioficeandfire.com/,12,0,0
+1762298681456,12,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-1,,true,,537,119,44,44,http://anapioficeandfire.com/,12,0,0
+1762298681468,18,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-1,text,true,,6101,119,44,44,https://anapioficeandfire.com/,18,0,0
+1762298681351,138,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-19,text,true,,2958,108,44,44,http://swapi.tech/,138,0,0
+1762298681409,103,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-33,text,true,,75605,234,45,45,https://rickandmortyapi.com/,28,0,12
+1762298681409,28,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-33,text,true,,277,117,45,45,http://rickandmortyapi.com/,28,0,12
+1762298681437,75,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-33,text,true,,75328,117,45,45,https://rickandmortyapi.com/,49,0,26
+1762298681462,54,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-37,text,true,,17998,216,45,45,https://pokeapi.co/,18,0,6
+1762298681462,18,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-37,,true,,508,108,45,45,http://pokeapi.co/,18,0,6
+1762298681480,36,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-37,text,true,,17490,108,45,45,https://pokeapi.co/,34,0,21
+1762298681112,410,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-27,text,true,,5841,234,45,45,https://hp-api.onrender.com/,197,0,7
+1762298681112,197,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-27,text,true,,364,117,45,45,http://hp-api.onrender.com/,197,0,7
+1762298681308,214,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-27,text,true,,5477,117,45,45,https://hp-api.onrender.com/,214,0,20
+1762298681517,26,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-2,text,true,,6642,238,45,45,https://anapioficeandfire.com/,13,0,0
+1762298681517,13,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-2,,true,,543,119,45,45,http://anapioficeandfire.com/,13,0,0
+1762298681530,13,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-2,text,true,,6099,119,45,45,https://anapioficeandfire.com/,13,0,0
+1762298681399,147,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-41,text,true,,2958,108,45,45,http://swapi.tech/,147,0,8
+1762298681500,56,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-12,text,true,,75605,234,45,45,https://rickandmortyapi.com/,15,0,0
+1762298681500,15,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-12,text,true,,277,117,45,45,http://rickandmortyapi.com/,15,0,0
+1762298681515,41,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-12,text,true,,75328,117,45,45,https://rickandmortyapi.com/,14,0,0
+1762298681537,29,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-15,text,true,,18008,216,45,45,https://pokeapi.co/,12,0,0
+1762298681537,12,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-15,,true,,516,108,45,45,http://pokeapi.co/,12,0,0
+1762298681549,17,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-15,text,true,,17492,108,45,45,https://pokeapi.co/,15,0,0
+1762298681534,68,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-24,text,true,,6648,238,45,45,https://anapioficeandfire.com/,32,0,8
+1762298681534,32,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-24,,true,,551,119,45,45,http://anapioficeandfire.com/,32,0,8
+1762298681566,36,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-24,text,true,,6097,119,45,45,https://anapioficeandfire.com/,36,0,21
+1762298681610,28,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-16,text,true,,18018,216,45,45,https://pokeapi.co/,10,0,0
+1762298681610,10,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-16,,true,,522,108,45,45,http://pokeapi.co/,10,0,0
+1762298681620,18,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-16,text,true,,17496,108,45,45,https://pokeapi.co/,17,0,0
+1762298681295,350,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-7,text,true,,5841,234,45,45,https://hp-api.onrender.com/,174,0,0
+1762298681295,174,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-7,text,true,,364,117,45,45,http://hp-api.onrender.com/,174,0,0
+1762298681468,177,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-7,text,true,,5477,117,45,45,https://hp-api.onrender.com/,177,0,0
+1762298681598,49,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-38,text,true,,17996,216,45,45,https://pokeapi.co/,18,0,6
+1762298681598,18,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-38,,true,,510,108,45,45,http://pokeapi.co/,18,0,6
+1762298681616,31,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-38,text,true,,17486,108,45,45,https://pokeapi.co/,30,0,18
+1762298681569,95,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-34,text,true,,75605,234,46,46,https://rickandmortyapi.com/,27,0,12
+1762298681569,27,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-34,text,true,,277,117,46,46,http://rickandmortyapi.com/,27,0,12
+1762298681596,68,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-34,text,true,,75328,117,46,46,https://rickandmortyapi.com/,42,0,28
+1762298681543,138,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-20,text,true,,2958,108,46,46,http://swapi.tech/,138,0,0
+1762298681552,148,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-42,text,true,,2958,108,46,46,http://swapi.tech/,148,0,8
+1762298681692,27,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-17,text,true,,18000,216,46,46,https://pokeapi.co/,11,0,0
+1762298681692,11,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-17,,true,,518,108,46,46,http://pokeapi.co/,11,0,0
+1762298681703,16,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-17,text,true,,17482,108,46,46,https://pokeapi.co/,14,0,0
+1762298681675,58,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-13,text,true,,75605,234,46,46,https://rickandmortyapi.com/,16,0,0
+1762298681675,16,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-13,text,true,,277,117,46,46,http://rickandmortyapi.com/,16,0,0
+1762298681691,42,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-13,text,true,,75328,117,46,46,https://rickandmortyapi.com/,15,0,0
+1762298681708,29,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-3,text,true,,6642,238,46,46,https://anapioficeandfire.com/,12,0,0
+1762298681708,12,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-3,,true,,541,119,46,46,http://anapioficeandfire.com/,12,0,0
+1762298681720,17,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-3,text,true,,6101,119,46,46,https://anapioficeandfire.com/,16,0,0
+1762298681717,27,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-4,text,true,,6642,238,46,46,https://anapioficeandfire.com/,11,0,0
+1762298681717,11,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-4,,true,,545,119,46,46,http://anapioficeandfire.com/,11,0,0
+1762298681728,16,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-4,text,true,,6097,119,46,46,https://anapioficeandfire.com/,16,0,0
+1762298681397,358,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-6,text,true,,5841,234,46,46,https://hp-api.onrender.com/,172,0,0
+1762298681397,172,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-6,text,true,,364,117,46,46,http://hp-api.onrender.com/,172,0,0
+1762298681569,186,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-6,text,true,,5477,117,46,46,https://hp-api.onrender.com/,186,0,0
+1762298681738,50,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-25,text,true,,6654,238,46,46,https://anapioficeandfire.com/,18,0,6
+1762298681738,18,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-25,,true,,547,119,46,46,http://anapioficeandfire.com/,18,0,6
+1762298681756,32,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-25,text,true,,6107,119,46,46,https://anapioficeandfire.com/,32,0,20
+1762298681705,101,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-35,text,true,,75605,234,47,47,https://rickandmortyapi.com/,31,0,16
+1762298681705,31,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-35,text,true,,277,117,47,47,http://rickandmortyapi.com/,31,0,16
+1762298681737,69,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-35,text,true,,75328,117,47,47,https://rickandmortyapi.com/,42,0,27
+1762298681759,52,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-39,text,true,,17992,216,47,47,https://pokeapi.co/,19,0,8
+1762298681759,19,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-39,,true,,506,108,47,47,http://pokeapi.co/,19,0,8
+1762298681778,33,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-39,text,true,,17486,108,47,47,https://pokeapi.co/,32,0,18
+1762298681401,411,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-29,text,true,,5841,234,47,47,https://hp-api.onrender.com/,212,0,7
+1762298681401,212,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-29,text,true,,364,117,47,47,http://hp-api.onrender.com/,212,0,7
+1762298681613,199,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-29,text,true,,5477,117,47,47,https://hp-api.onrender.com/,199,0,18
+1762298681780,56,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-14,text,true,,75605,234,47,47,https://rickandmortyapi.com/,14,0,0
+1762298681780,14,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-14,text,true,,277,117,47,47,http://rickandmortyapi.com/,14,0,0
+1762298681794,42,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-14,text,true,,75328,117,47,47,https://rickandmortyapi.com/,15,0,0
+1762298681700,138,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-21,text,true,,2946,108,47,47,http://swapi.tech/,138,0,0
+1762298681702,146,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-43,text,true,,2946,108,47,47,http://swapi.tech/,146,0,7
+1762298681848,24,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-5,text,true,,6644,238,47,47,https://anapioficeandfire.com/,11,0,0
+1762298681848,11,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-5,,true,,541,119,47,47,http://anapioficeandfire.com/,11,0,0
+1762298681859,13,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-5,text,true,,6103,119,47,47,https://anapioficeandfire.com/,13,0,0
+1762298681835,58,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-26,text,true,,6640,238,47,47,https://anapioficeandfire.com/,19,0,7
+1762298681835,19,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-26,,true,,547,119,47,47,http://anapioficeandfire.com/,19,0,7
+1762298681854,39,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-26,text,true,,6093,119,47,47,https://anapioficeandfire.com/,39,0,20
+1762298681303,601,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-28,text,true,,5841,234,47,47,https://hp-api.onrender.com/,401,0,7
+1762298681303,401,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-28,text,true,,364,117,47,47,http://hp-api.onrender.com/,401,0,7
+1762298681704,200,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-28,text,true,,5477,117,47,47,https://hp-api.onrender.com/,200,0,19
+1762298681879,26,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-18,text,true,,17998,216,47,47,https://pokeapi.co/,12,0,0
+1762298681879,12,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-18,,true,,510,108,47,47,http://pokeapi.co/,12,0,0
+1762298681891,14,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-18,text,true,,17488,108,47,47,https://pokeapi.co/,13,0,0
+1762298681800,137,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-22,text,true,,2946,108,47,47,http://swapi.tech/,137,0,0
+1762298681901,53,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-40,text,true,,17998,216,48,48,https://pokeapi.co/,19,0,7
+1762298681901,19,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-40,,true,,510,108,48,48,http://pokeapi.co/,19,0,7
+1762298681921,33,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-40,text,true,,17488,108,48,48,https://pokeapi.co/,32,0,19
+1762298681865,97,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-36,text,true,,75605,234,48,48,https://rickandmortyapi.com/,27,0,12
+1762298681865,27,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-36,text,true,,277,117,48,48,http://rickandmortyapi.com/,27,0,12
+1762298681892,70,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-36,text,true,,75328,117,48,48,https://rickandmortyapi.com/,43,0,29
+1762298681555,423,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-30,text,true,,5841,234,48,48,https://hp-api.onrender.com/,223,0,8
+1762298681555,223,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-30,text,true,,364,117,48,48,http://hp-api.onrender.com/,223,0,8
+1762298681778,200,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-30,text,true,,5477,117,48,48,https://hp-api.onrender.com/,200,0,19
+1762298681417,577,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-8,text,true,,5841,234,48,48,https://hp-api.onrender.com/,374,0,0
+1762298681417,374,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-8,text,true,,364,117,48,48,http://hp-api.onrender.com/,374,0,0
+1762298681791,203,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-8,text,true,,5477,117,48,48,https://hp-api.onrender.com/,203,0,0
+1762298681853,145,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-44,text,true,,2946,108,48,48,http://swapi.tech/,145,0,7
+1762298681989,29,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-19,text,true,,18004,216,48,48,https://pokeapi.co/,12,0,0
+1762298681989,12,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-19,,true,,514,108,48,48,http://pokeapi.co/,12,0,0
+1762298682001,17,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-19,text,true,,17490,108,48,48,https://pokeapi.co/,15,0,0
+1762298682023,50,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-27,text,true,,6642,238,48,48,https://anapioficeandfire.com/,18,0,7
+1762298682023,18,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-27,,true,,545,119,48,48,http://anapioficeandfire.com/,18,0,7
+1762298682041,32,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-27,text,true,,6097,119,48,48,https://anapioficeandfire.com/,32,0,20
+1762298682047,57,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-41,text,true,,17998,216,49,49,https://pokeapi.co/,20,0,7
+1762298682047,20,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-41,,true,,512,108,49,49,http://pokeapi.co/,20,0,7
+1762298682067,37,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-41,text,true,,17486,108,49,49,https://pokeapi.co/,36,0,21
+1762298681737,367,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-10,text,true,,5841,234,49,49,https://hp-api.onrender.com/,183,0,0
+1762298681737,183,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-10,text,true,,364,117,49,49,http://hp-api.onrender.com/,183,0,0
+1762298681920,184,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-10,text,true,,5477,117,49,49,https://hp-api.onrender.com/,184,0,0
+1762298681713,393,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-31,text,true,,5841,234,49,49,https://hp-api.onrender.com/,176,0,8
+1762298681713,176,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-31,text,true,,364,117,49,49,http://hp-api.onrender.com/,176,0,8
+1762298681889,217,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-31,text,true,,5477,117,49,49,https://hp-api.onrender.com/,217,0,19
+1762298681976,136,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-23,text,true,,2946,108,49,49,http://swapi.tech/,136,0,0
+1762298682017,97,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-37,text,true,,75605,234,49,49,https://rickandmortyapi.com/,28,0,12
+1762298682017,28,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-37,text,true,,277,117,49,49,http://rickandmortyapi.com/,28,0,12
+1762298682045,69,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-37,text,true,,75328,117,49,49,https://rickandmortyapi.com/,40,0,27
+1762298682066,58,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-15,text,true,,75605,234,49,49,https://rickandmortyapi.com/,16,0,0
+1762298682066,16,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-15,text,true,,277,117,49,49,http://rickandmortyapi.com/,16,0,0
+1762298682083,41,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-15,text,true,,75328,117,49,49,https://rickandmortyapi.com/,14,0,0
+1762298681986,141,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-1,text,true,,2946,108,49,49,http://swapi.tech/,141,0,0
+1762298681792,340,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-9,text,true,,5841,234,49,49,https://hp-api.onrender.com/,170,0,0
+1762298681792,170,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-9,text,true,,364,117,49,49,http://hp-api.onrender.com/,170,0,0
+1762298681962,170,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-9,text,true,,5477,117,49,49,https://hp-api.onrender.com/,169,0,0
+1762298681997,150,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-45,text,true,,2947,108,49,49,http://swapi.tech/,150,0,7
+1762298682146,22,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-7,text,true,,6632,238,49,49,https://anapioficeandfire.com/,9,0,0
+1762298682146,9,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-7,,true,,537,119,49,49,http://anapioficeandfire.com/,9,0,0
+1762298682155,13,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-7,text,true,,6095,119,49,49,https://anapioficeandfire.com/,12,0,0
+1762298682044,137,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-2,text,true,,2946,108,49,49,http://swapi.tech/,134,0,0
+1762298682139,59,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-16,text,true,,75605,234,49,49,https://rickandmortyapi.com/,16,0,0
+1762298682139,16,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-16,text,true,,277,117,49,49,http://rickandmortyapi.com/,16,0,0
+1762298682155,43,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-16,text,true,,75328,117,49,49,https://rickandmortyapi.com/,16,0,0
+1762298682181,27,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-20,text,true,,18012,216,49,49,https://pokeapi.co/,12,0,0
+1762298682181,12,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-20,,true,,518,108,49,49,http://pokeapi.co/,12,0,0
+1762298682193,15,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-20,text,true,,17494,108,49,49,https://pokeapi.co/,14,0,0
+1762298682104,134,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-24,text,true,,2946,108,49,49,http://swapi.tech/,134,0,0
+1762298682148,96,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-38,text,true,,75605,234,49,49,https://rickandmortyapi.com/,28,0,13
+1762298682148,28,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-38,text,true,,277,117,49,49,http://rickandmortyapi.com/,28,0,13
+1762298682177,67,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-38,text,true,,75328,117,49,49,https://rickandmortyapi.com/,41,0,27
+1762298681863,392,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-32,text,true,,5841,234,50,50,https://hp-api.onrender.com/,189,0,6
+1762298681863,189,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-32,text,true,,364,117,50,50,http://hp-api.onrender.com/,189,0,6
+1762298682052,203,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-32,text,true,,5477,117,50,50,https://hp-api.onrender.com/,203,0,19
+1762298682201,55,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-42,text,true,,18004,216,50,50,https://pokeapi.co/,19,0,7
+1762298682201,19,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-42,,true,,516,108,50,50,http://pokeapi.co/,19,0,7
+1762298682220,36,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-42,text,true,,17488,108,50,50,https://pokeapi.co/,35,0,19
+1762298682219,54,Rick and Morty - Rick Sanchez,200,OK,Usuários Simultâneos 1-17,text,true,,75605,234,50,50,https://rickandmortyapi.com/,15,0,0
+1762298682219,15,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-17,text,true,,277,117,50,50,http://rickandmortyapi.com/,15,0,0
+1762298682234,39,Rick and Morty - Rick Sanchez-1,200,OK,Usuários Simultâneos 1-17,text,true,,75328,117,50,50,https://rickandmortyapi.com/,14,0,0
+1762298682256,26,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-6,text,true,,6630,238,50,50,https://anapioficeandfire.com/,12,0,0
+1762298682256,12,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-6,,true,,539,119,50,50,http://anapioficeandfire.com/,12,0,0
+1762298682268,14,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-6,text,true,,6091,119,50,50,https://anapioficeandfire.com/,13,0,0
+1762298682151,154,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-46,text,true,,2947,108,50,50,http://swapi.tech/,151,0,7
+1762298681959,366,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-11,text,true,,5841,234,50,50,https://hp-api.onrender.com/,186,0,0
+1762298681959,186,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-11,text,true,,364,117,50,50,http://hp-api.onrender.com/,186,0,0
+1762298682145,180,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-11,text,true,,5477,117,50,50,https://hp-api.onrender.com/,180,0,0
+1762298682313,51,Game of Thrones - Jon Snow,200,OK,Usuários Simultâneos 1-29,text,true,,6656,238,50,50,https://anapioficeandfire.com/,17,0,7
+1762298682313,17,Game of Thrones - Jon Snow-0,301,Moved Permanently,Usuários Simultâneos 1-29,,true,,549,119,50,50,http://anapioficeandfire.com/,17,0,7
+1762298682331,33,Game of Thrones - Jon Snow-1,200,OK,Usuários Simultâneos 1-29,text,true,,6107,119,50,50,https://anapioficeandfire.com/,33,0,20
+1762298682338,30,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-21,text,true,,18000,216,50,50,https://pokeapi.co/,11,0,0
+1762298682338,11,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-21,,true,,514,108,50,50,http://pokeapi.co/,11,0,0
+1762298682349,19,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-21,text,true,,17486,108,50,50,https://pokeapi.co/,18,0,0
+1762298682239,136,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-3,text,true,,2946,108,50,50,http://swapi.tech/,136,0,0
+1762298682245,136,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-4,text,true,,2946,108,50,50,http://swapi.tech/,136,0,0
+1762298682057,340,Harry Potter - Characters,200,OK,Usuários Simultâneos 1-12,text,true,,5841,234,50,50,https://hp-api.onrender.com/,178,0,0
+1762298682057,178,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-12,text,true,,364,117,50,50,http://hp-api.onrender.com/,178,0,0
+1762298682235,162,Harry Potter - Characters-1,200,OK,Usuários Simultâneos 1-12,text,true,,5477,117,50,50,https://hp-api.onrender.com/,162,0,0
+1762298682014,387,Harry Potter - Characters,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-33,text,false,,4108,117,50,50,https://hp-api.onrender.com/,193,0,7
+1762298682373,28,SWAPI - Luke Skywalker ,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-5,text,false,,2775,0,50,50,http://swapi.tech/,0,0,0
+1762298682014,193,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-33,text,true,,364,117,50,50,http://hp-api.onrender.com/,193,0,7
+1762298682207,194,Harry Potter - Characters-1,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-33,text,false,,3744,0,50,50,https://hp-api.onrender.com/,0,0,18
+1762298682301,101,SWAPI - Luke Skywalker ,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-47,text,false,,2775,0,43,43,http://swapi.tech/,0,0,7
+1762298682234,171,Harry Potter - Characters,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-13,text,false,,2775,0,28,28,http://hp-api.onrender.com/,0,0,0
+1762298682404,1,Game of Thrones - Jon Snow,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-28,text,false,,2228,0,27,27,http://anapioficeandfire.com/,0,0,1
+1762298682289,117,SWAPI - Luke Skywalker ,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-25,text,false,,2775,0,21,21,http://swapi.tech/,0,0,0
+1762298682312,95,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-39,text,false,,3440,117,20,20,https://rickandmortyapi.com/,28,0,13
+1762298682312,28,Rick and Morty - Rick Sanchez-0,301,Moved Permanently,Usuários Simultâneos 1-39,text,true,,277,117,20,20,http://rickandmortyapi.com/,28,0,13
+1762298682341,66,Rick and Morty - Rick Sanchez-1,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-39,text,false,,3163,0,20,20,https://rickandmortyapi.com/,44,0,29
+1762298682394,13,SWAPI - Luke Skywalker ,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-26,text,false,,2775,0,16,16,http://swapi.tech/,0,0,0
+1762298682307,101,Harry Potter - Characters,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-35,text,false,,2775,0,16,16,http://hp-api.onrender.com/,0,0,7
+1762298682337,72,Harry Potter - Characters,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-14,text,false,,2775,0,10,10,http://hp-api.onrender.com/,0,0,0
+1762298682406,3,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-18,text,false,,2775,0,7,7,http://rickandmortyapi.com/,0,0,0
+1762298682350,61,PokéAPI - Pikachu,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-43,text,false,,4256,108,4,4,https://pokeapi.co/,16,0,6
+1762298682165,246,Harry Potter - Characters,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-34,text,false,,4180,117,5,4,https://hp-api.onrender.com/,230,0,8
+1762298682350,16,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-43,,true,,512,108,4,4,http://pokeapi.co/,16,0,6
+1762298682165,230,Harry Potter - Characters-0,301,Moved Permanently,Usuários Simultâneos 1-34,text,true,,364,117,5,4,http://hp-api.onrender.com/,230,0,8
+1762298682367,44,PokéAPI - Pikachu-1,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-43,text,false,,3744,0,4,4,https://pokeapi.co/,0,0,20
+1762298682395,16,Harry Potter - Characters-1,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-34,text,false,,3816,0,5,4,https://hp-api.onrender.com/,0,0,16

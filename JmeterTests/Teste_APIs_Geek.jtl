@@ -1,0 +1,181 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1762299708072,290,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-1,text,true,,2951,108,6,6,http://swapi.tech/,290,0,8
+1762299708222,313,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-2,text,true,,2951,108,7,7,http://swapi.tech/,313,0,8
+1762299708373,277,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-3,text,true,,2950,108,8,8,http://swapi.tech/,277,0,8
+1762299708524,146,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-4,text,true,,2950,108,8,8,http://swapi.tech/,146,0,7
+1762299708676,146,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-5,text,true,,2954,108,9,9,http://swapi.tech/,146,0,7
+1762299708863,60,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-1,text,true,,18004,216,9,9,https://pokeapi.co/,19,0,7
+1762299708863,19,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-1,,true,,512,108,9,9,http://pokeapi.co/,19,0,7
+1762299708882,41,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-1,text,true,,17492,108,9,9,https://pokeapi.co/,40,0,22
+1762299709037,59,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-2,text,true,,17990,216,11,11,https://pokeapi.co/,24,0,11
+1762299709037,24,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-2,,true,,504,108,11,11,http://pokeapi.co/,24,0,11
+1762299709061,35,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-2,text,true,,17486,108,11,11,https://pokeapi.co/,34,0,18
+1762299708973,144,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-7,text,true,,2954,108,11,11,http://swapi.tech/,144,0,7
+1762299708824,308,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-6,text,true,,2955,108,11,11,http://swapi.tech/,308,0,7
+1762299709151,55,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-3,text,true,,17994,216,11,11,https://pokeapi.co/,19,0,7
+1762299709151,19,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-3,,true,,508,108,11,11,http://pokeapi.co/,19,0,7
+1762299709170,36,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-3,text,true,,17486,108,11,11,https://pokeapi.co/,35,0,19
+1762299709170,54,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-4,text,true,,17996,216,12,12,https://pokeapi.co/,19,0,7
+1762299709170,19,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-4,,true,,506,108,12,12,http://pokeapi.co/,19,0,7
+1762299709189,35,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-4,text,true,,17490,108,12,12,https://pokeapi.co/,34,0,19
+1762299709123,147,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-8,text,true,,2954,108,12,12,http://swapi.tech/,147,0,7
+1762299709323,54,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-5,text,true,,18000,216,13,13,https://pokeapi.co/,18,0,7
+1762299709323,18,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-5,,true,,510,108,13,13,http://pokeapi.co/,18,0,7
+1762299709341,36,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-5,text,true,,17490,108,13,13,https://pokeapi.co/,35,0,18
+1762299709273,149,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-9,text,true,,2954,108,13,13,http://swapi.tech/,149,0,8
+1762299709424,149,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-10,text,true,,2954,108,14,14,http://swapi.tech/,149,0,8
+1762299709619,53,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-7,text,true,,17996,216,14,14,https://pokeapi.co/,18,0,7
+1762299709619,18,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-7,,true,,512,108,14,14,http://pokeapi.co/,18,0,7
+1762299709638,34,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-7,text,true,,17484,108,14,14,https://pokeapi.co/,32,0,19
+1762299709649,53,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-6,text,true,,18002,216,15,15,https://pokeapi.co/,19,0,7
+1762299709649,19,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-6,,true,,510,108,15,15,http://pokeapi.co/,19,0,7
+1762299709668,34,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-6,text,true,,17492,108,15,15,https://pokeapi.co/,33,0,19
+1762299709578,159,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-11,text,true,,2951,108,15,15,http://swapi.tech/,159,0,8
+1762299709772,61,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-8,text,true,,17998,216,16,16,https://pokeapi.co/,26,0,7
+1762299709772,26,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-8,,true,,514,108,16,16,http://pokeapi.co/,26,0,7
+1762299709798,35,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-8,text,true,,17484,108,16,16,https://pokeapi.co/,34,0,18
+1762299709724,149,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-12,text,true,,2950,108,16,16,http://swapi.tech/,149,0,7
+1762299709923,52,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-9,text,true,,18004,216,16,16,https://pokeapi.co/,19,0,7
+1762299709923,19,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-9,,true,,516,108,16,16,http://pokeapi.co/,19,0,7
+1762299709942,33,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-9,text,true,,17488,108,16,16,https://pokeapi.co/,32,0,18
+1762299709872,145,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-13,text,true,,2950,108,17,17,http://swapi.tech/,145,0,8
+1762299710075,57,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-10,text,true,,18018,216,18,18,https://pokeapi.co/,20,0,7
+1762299710075,20,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-10,,true,,522,108,18,18,http://pokeapi.co/,20,0,7
+1762299710095,37,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-10,text,true,,17496,108,18,18,https://pokeapi.co/,36,0,18
+1762299710028,150,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-14,text,true,,2950,108,18,18,http://swapi.tech/,150,0,7
+1762299710239,53,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-11,text,true,,17994,216,19,19,https://pokeapi.co/,18,0,7
+1762299710239,18,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-11,,true,,504,108,19,19,http://pokeapi.co/,18,0,7
+1762299710257,35,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-11,text,true,,17490,108,19,19,https://pokeapi.co/,34,0,18
+1762299710177,151,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-15,text,true,,2950,108,19,19,http://swapi.tech/,151,0,8
+1762299710374,58,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-12,text,true,,18010,216,20,20,https://pokeapi.co/,22,0,10
+1762299710374,22,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-12,,true,,514,108,20,20,http://pokeapi.co/,22,0,10
+1762299710396,36,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-12,text,true,,17496,108,20,20,https://pokeapi.co/,34,0,19
+1762299710328,154,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-16,text,true,,2951,108,20,20,http://swapi.tech/,154,0,8
+1762299710519,54,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-13,text,true,,18012,216,20,20,https://pokeapi.co/,20,0,7
+1762299710519,20,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-13,,true,,514,108,20,20,http://pokeapi.co/,20,0,7
+1762299710539,34,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-13,text,true,,17498,108,20,20,https://pokeapi.co/,33,0,19
+1762299710478,178,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-17,text,true,,2951,108,21,21,http://swapi.tech/,178,0,7
+1762299710679,53,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-14,text,true,,18000,216,22,22,https://pokeapi.co/,19,0,7
+1762299710679,19,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-14,,true,,512,108,22,22,http://pokeapi.co/,19,0,7
+1762299710698,34,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-14,text,true,,17488,108,22,22,https://pokeapi.co/,33,0,18
+1762299710623,144,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-18,text,true,,2950,108,22,22,http://swapi.tech/,144,0,7
+1762299710829,55,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-15,text,true,,18010,216,23,23,https://pokeapi.co/,18,0,7
+1762299710829,18,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-15,,true,,518,108,23,23,http://pokeapi.co/,18,0,7
+1762299710848,36,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-15,text,true,,17492,108,23,23,https://pokeapi.co/,35,0,19
+1762299710772,161,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-19,text,true,,2951,108,23,23,http://swapi.tech/,161,0,8
+1762299710983,55,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-16,text,true,,18012,216,24,24,https://pokeapi.co/,17,0,7
+1762299710983,17,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-16,,true,,516,108,24,24,http://pokeapi.co/,17,0,7
+1762299711000,38,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-16,text,true,,17496,108,24,24,https://pokeapi.co/,36,0,19
+1762299710929,146,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-20,text,true,,2950,108,24,24,http://swapi.tech/,146,0,6
+1762299711157,55,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-17,text,true,,18008,216,25,25,https://pokeapi.co/,21,0,7
+1762299711157,21,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-17,,true,,516,108,25,25,http://pokeapi.co/,21,0,7
+1762299711178,34,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-17,text,true,,17492,108,25,25,https://pokeapi.co/,33,0,20
+1762299711077,165,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-21,text,true,,2950,108,25,25,http://swapi.tech/,162,0,8
+1762299711268,58,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-18,text,true,,17994,216,26,26,https://pokeapi.co/,21,0,7
+1762299711268,21,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-18,,true,,506,108,26,26,http://pokeapi.co/,21,0,7
+1762299711289,37,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-18,text,true,,17488,108,26,26,https://pokeapi.co/,36,0,21
+1762299711227,150,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-22,text,true,,2950,108,26,26,http://swapi.tech/,150,0,7
+1762299711434,54,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-19,text,true,,18002,216,27,27,https://pokeapi.co/,18,0,7
+1762299711434,18,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-19,,true,,514,108,27,27,http://pokeapi.co/,18,0,7
+1762299711452,36,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-19,text,true,,17488,108,27,27,https://pokeapi.co/,34,0,19
+1762299711376,149,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-23,text,true,,2950,108,27,27,http://swapi.tech/,149,0,8
+1762299711577,50,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-20,text,true,,18006,216,28,28,https://pokeapi.co/,17,0,7
+1762299711577,17,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-20,,true,,518,108,28,28,http://pokeapi.co/,17,0,7
+1762299711595,32,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-20,text,true,,17488,108,28,28,https://pokeapi.co/,31,0,18
+1762299711525,145,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-24,text,true,,2950,108,28,28,http://swapi.tech/,145,0,7
+1762299711743,53,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-21,text,true,,17996,216,29,29,https://pokeapi.co/,18,0,8
+1762299711743,18,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-21,,true,,508,108,29,29,http://pokeapi.co/,18,0,8
+1762299711762,34,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-21,text,true,,17488,108,29,29,https://pokeapi.co/,33,0,20
+1762299711677,150,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-25,text,true,,2958,108,29,29,http://swapi.tech/,150,0,8
+1762299711878,53,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-22,text,true,,17998,216,30,30,https://pokeapi.co/,18,0,7
+1762299711878,18,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-22,,true,,512,108,30,30,http://pokeapi.co/,18,0,7
+1762299711896,35,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-22,text,true,,17486,108,30,30,https://pokeapi.co/,34,0,19
+1762299711823,147,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-26,text,true,,2958,108,30,30,http://swapi.tech/,144,0,6
+1762299712026,53,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-23,text,true,,18004,216,31,31,https://pokeapi.co/,17,0,7
+1762299712026,17,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-23,,true,,512,108,31,31,http://pokeapi.co/,17,0,7
+1762299712043,36,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-23,text,true,,17492,108,31,31,https://pokeapi.co/,34,0,19
+1762299711976,144,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-27,text,true,,2958,108,31,31,http://swapi.tech/,144,0,8
+1762299712171,53,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-24,text,true,,18006,216,31,31,https://pokeapi.co/,20,0,7
+1762299712171,20,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-24,,true,,514,108,31,31,http://pokeapi.co/,20,0,7
+1762299712191,33,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-24,text,true,,17492,108,31,31,https://pokeapi.co/,32,0,18
+1762299712125,164,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-28,text,true,,2959,108,32,32,http://swapi.tech/,164,0,7
+1762299712327,62,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-25,text,true,,18004,216,33,33,https://pokeapi.co/,19,0,8
+1762299712327,19,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-25,,true,,512,108,33,33,http://pokeapi.co/,19,0,8
+1762299712346,43,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-25,text,true,,17492,108,33,33,https://pokeapi.co/,41,0,20
+1762299712276,149,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-29,text,true,,2958,108,33,33,http://swapi.tech/,145,0,9
+1762299712472,54,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-26,text,true,,18004,216,33,33,https://pokeapi.co/,19,0,8
+1762299712472,19,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-26,,true,,518,108,33,33,http://pokeapi.co/,19,0,8
+1762299712492,34,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-26,text,true,,17486,108,33,33,https://pokeapi.co/,33,0,18
+1762299712426,151,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-30,text,true,,2958,108,34,34,http://swapi.tech/,151,0,8
+1762299712620,53,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-27,text,true,,18000,216,34,34,https://pokeapi.co/,19,0,9
+1762299712620,19,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-27,,true,,506,108,34,34,http://pokeapi.co/,19,0,9
+1762299712639,34,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-27,text,true,,17494,108,34,34,https://pokeapi.co/,33,0,19
+1762299712574,154,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-31,text,true,,2959,108,35,35,http://swapi.tech/,150,0,7
+1762299712790,51,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-28,text,true,,17998,216,36,36,https://pokeapi.co/,18,0,7
+1762299712790,18,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-28,,true,,510,108,36,36,http://pokeapi.co/,18,0,7
+1762299712808,33,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-28,text,true,,17488,108,36,36,https://pokeapi.co/,32,0,18
+1762299712726,145,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-32,text,true,,2946,108,36,36,http://swapi.tech/,145,0,7
+1762299712926,55,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-29,text,true,,18000,216,37,37,https://pokeapi.co/,18,0,7
+1762299712926,18,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-29,,true,,514,108,37,37,http://pokeapi.co/,18,0,7
+1762299712944,37,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-29,text,true,,17486,108,37,37,https://pokeapi.co/,36,0,23
+1762299712878,163,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-33,text,true,,2947,108,37,37,http://swapi.tech/,163,0,7
+1762299713078,54,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-30,text,true,,18008,216,38,38,https://pokeapi.co/,18,0,7
+1762299713078,18,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-30,,true,,518,108,38,38,http://pokeapi.co/,18,0,7
+1762299713097,35,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-30,text,true,,17490,108,38,38,https://pokeapi.co/,34,0,19
+1762299713028,158,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-34,text,true,,2947,108,38,38,http://swapi.tech/,158,0,6
+1762299713230,54,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-31,text,true,,18006,216,39,39,https://pokeapi.co/,18,0,7
+1762299713230,18,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-31,,true,,516,108,39,39,http://pokeapi.co/,18,0,7
+1762299713248,36,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-31,text,true,,17490,108,39,39,https://pokeapi.co/,35,0,18
+1762299713177,144,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-35,text,true,,2946,108,39,39,http://swapi.tech/,144,0,8
+1762299713372,53,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-32,text,true,,17992,216,39,39,https://pokeapi.co/,18,0,7
+1762299713372,18,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-32,,true,,514,108,39,39,http://pokeapi.co/,18,0,7
+1762299713391,34,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-32,text,true,,17478,108,39,39,https://pokeapi.co/,32,0,18
+1762299713327,143,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-36,text,true,,2946,108,40,40,http://swapi.tech/,143,0,7
+1762299713542,60,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-33,text,true,,17990,216,41,41,https://pokeapi.co/,21,0,8
+1762299713542,21,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-33,,true,,504,108,41,41,http://pokeapi.co/,21,0,8
+1762299713563,39,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-33,text,true,,17486,108,41,41,https://pokeapi.co/,38,0,20
+1762299713474,145,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-37,text,true,,2946,108,41,41,http://swapi.tech/,145,0,7
+1762299713688,53,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-34,text,true,,18008,216,42,42,https://pokeapi.co/,17,0,7
+1762299713688,17,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-34,,true,,518,108,42,42,http://pokeapi.co/,17,0,7
+1762299713706,35,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-34,text,true,,17490,108,42,42,https://pokeapi.co/,33,0,20
+1762299713626,148,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-38,text,true,,2954,108,42,42,http://swapi.tech/,148,0,7
+1762299713821,53,PokéAPI - Pikachu,200,OK,Usuários Simultâneos 1-35,text,true,,17994,216,42,42,https://pokeapi.co/,18,0,7
+1762299713821,18,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-35,,true,,506,108,42,42,http://pokeapi.co/,18,0,7
+1762299713839,35,PokéAPI - Pikachu-1,200,OK,Usuários Simultâneos 1-35,text,true,,17488,108,42,42,https://pokeapi.co/,34,0,19
+1762299713777,148,SWAPI - Luke Skywalker ,200,OK,Usuários Simultâneos 1-39,text,true,,2954,108,43,43,http://swapi.tech/,148,0,7
+1762299711990,2003,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-19,text,false,,2228,0,42,42,http://rickandmortyapi.com/,0,0,2003
+1762299713786,207,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-31,text,false,,2228,0,42,42,http://rickandmortyapi.com/,0,0,207
+1762299713027,966,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-26,text,false,,2228,0,42,42,http://rickandmortyapi.com/,0,0,966
+1762299713175,818,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-27,text,false,,2228,0,42,42,http://rickandmortyapi.com/,0,0,818
+1762299713970,24,PokéAPI - Pikachu,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-36,text,false,,3375,108,38,38,https://pokeapi.co/,20,0,7
+1762299713970,20,PokéAPI - Pikachu-0,301,Moved Permanently,Usuários Simultâneos 1-36,,true,,516,108,38,38,http://pokeapi.co/,20,0,7
+1762299713990,4,PokéAPI - Pikachu-1,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-36,text,false,,2859,0,38,38,https://pokeapi.co/,0,0,4
+1762299711233,2761,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-14,text,false,,2228,0,36,36,http://rickandmortyapi.com/,0,0,2761
+1762299711385,2609,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-15,text,false,,2228,0,36,36,http://rickandmortyapi.com/,0,0,2609
+1762299711540,2455,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-16,text,false,,2228,0,36,36,http://rickandmortyapi.com/,0,0,2455
+1762299713634,361,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-30,text,false,,2228,0,33,33,http://rickandmortyapi.com/,0,0,361
+1762299710476,3520,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-9,text,false,,2228,0,29,29,http://rickandmortyapi.com/,0,0,3520
+1762299712432,1564,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-22,text,false,,2228,0,29,29,http://rickandmortyapi.com/,0,0,1564
+1762299713483,513,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-29,text,false,,2228,0,29,29,http://rickandmortyapi.com/,0,0,513
+1762299710934,3062,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-12,text,false,,2228,0,29,29,http://rickandmortyapi.com/,0,0,3062
+1762299713926,70,SWAPI - Luke Skywalker ,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-40,text,false,,2775,0,30,30,http://swapi.tech/,0,0,8
+1762299711074,2922,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-13,text,false,,2228,0,30,30,http://rickandmortyapi.com/,0,0,2922
+1762299711712,2285,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-17,text,false,,2228,0,27,27,http://rickandmortyapi.com/,0,0,2285
+1762299709725,4272,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-4,text,false,,2228,0,25,25,http://rickandmortyapi.com/,0,0,4272
+1762299710203,3795,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-6,text,false,,2228,0,21,21,http://rickandmortyapi.com/,0,0,3795
+1762299709597,4403,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-2,text,false,,2228,0,20,20,http://rickandmortyapi.com/,0,0,4403
+1762299712297,1703,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-21,text,false,,2228,0,20,20,http://rickandmortyapi.com/,0,0,1703
+1762299712724,1279,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-24,text,false,,2228,0,17,17,http://rickandmortyapi.com/,0,0,1279
+1762299713342,661,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-28,text,false,,2228,0,16,16,http://rickandmortyapi.com/,0,0,661
+1762299709425,4579,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-1,text,false,,2228,0,16,16,http://rickandmortyapi.com/,0,0,4579
+1762299711829,2175,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-18,text,false,,2228,0,16,16,http://rickandmortyapi.com/,0,0,2175
+1762299710174,3830,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-7,text,false,,2228,0,13,13,http://rickandmortyapi.com/,0,0,3830
+1762299709707,4297,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-3,text,false,,2228,0,13,13,http://rickandmortyapi.com/,0,0,4297
+1762299710795,3210,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-11,text,false,,2228,0,10,10,http://rickandmortyapi.com/,0,0,3210
+1762299713926,79,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-32,text,false,,2228,0,11,11,http://rickandmortyapi.com/,0,0,79
+1762299709877,4128,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-5,text,false,,2228,0,11,11,http://rickandmortyapi.com/,0,0,4128
+1762299712129,1876,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-20,text,false,,2228,0,9,9,http://rickandmortyapi.com/,0,0,1876
+1762299712890,1115,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-25,text,false,,2228,0,9,9,http://rickandmortyapi.com/,0,0,1115
+1762299710335,3670,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-8,text,false,,2228,0,10,10,http://rickandmortyapi.com/,0,0,3670
+1762299710652,3354,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-10,text,false,,2228,0,2,2,http://rickandmortyapi.com/,0,0,3354
+1762299712580,1426,Rick and Morty - Rick Sanchez,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Usuários Simultâneos 1-23,text,false,,2228,0,2,2,http://rickandmortyapi.com/,0,0,1426
